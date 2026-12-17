@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="tr" data-l="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cukkoo araçları</title>
+<meta name="claude:search" content="A bilingual Turkish and English showcase site for four open-source tools: Darter, OpenRecover, Seekr and Deckpress. Each tool has a short description, its main features, a screenshot or benchmark and download links. White and ink layout with coloured tool tiles and a language switch.">
+<meta name="description" content="Darter, OpenRecover, Seekr ve Deckpress: Windows ve tarayıcı için ücretsiz, açık kaynak araçlar. Free, open-source tools for Windows and the browser.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--alt:light-dark(#eef1f4,#171c21);--ink:light-dark(#101418,#eef1f4);--soft:light-dark(#4a5560,#a7b1bb);--line:light-dark(#d6dce2,#2a323a);--yel:#ffd84a;--btn:light-dark(#101418,#eef1f4);--btnInk:light-dark(#ffffff,#101418)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+[data-l=tr] .en,[data-l=en] .tr{display:none}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-weight:800;line-height:1.05;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(40px,6vw,64px)}
+h2{font-size:clamp(32px,4vw,48px)}
+p{margin:0}
+
+/* top bar */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:8px;padding-block:10px}
+nav .brand{font-weight:800;font-size:18px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px;min-height:44px}
+nav .brand img{border-radius:22%}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{text-decoration:none;font-weight:600;font-size:14px;padding:0 10px;min-height:40px;display:flex;align-items:center;border-radius:8px;white-space:nowrap}
+nav .links a:hover{background:var(--alt)}
+.lang{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;flex:none}
+.lang button{display:flex;align-items:center;justify-content:center;font:700 14px Manrope,system-ui,sans-serif;border:0;background:transparent;color:var(--ink);padding:0 12px;min-height:40px;min-width:44px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--btn);color:var(--btnInk)}
+@media(max-width:760px){nav .links{display:none}}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.lead{font-size:clamp(18px,2vw,21px);color:var(--soft);margin-top:18px;max-width:34ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.facts span{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:20px;aspect-ratio:1.15;padding:clamp(14px,2vw,22px);border-radius:20px;color:#fff;text-decoration:none;background:var(--c);position:relative;overflow:hidden}
+.tile:after{content:"";position:absolute;right:-30%;bottom:-40%;width:90%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.08)}
+.tile img{width:clamp(56px,9vw,96px);height:auto;aspect-ratio:1;border-radius:22%;box-shadow:0 10px 24px rgba(0,0,0,.25);position:relative;z-index:1}
+.tile b{font-size:clamp(19px,2.2vw,26px);display:block;line-height:1.1}
+.tile small{font-size:14px;opacity:.88;display:block;margin-top:4px;white-space:nowrap}
+.tile:hover img{transform:translateY(-2px)}
+.tile:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* tool sections */
+.tool:nth-of-type(even){background:var(--alt)}
+.tool .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr);gap:clamp(24px,4vw,64px);align-items:center}
+.head{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.head img{width:64px;height:64px;border-radius:22%;flex:none}
+.head h2{display:block}
+.meta{font-size:14px;color:var(--soft);font-weight:600;margin-top:6px}
+.tool p.lead{font-size:19px;margin:10px 0 18px}
+ul{margin:0;padding-left:1.25em}
+li{margin:6px 0}
+li::marker{color:var(--c)}
+.btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px;max-width:440px}
+.btns .wide{grid-column:span 2}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;line-height:1.2;padding:0 14px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid var(--btn)}
+.btn.main{background:var(--btn);color:var(--btnInk)}
+.btn:hover{transform:translateY(-1px)}
+.shot{display:block;border-radius:14px;border:1px solid var(--line);box-shadow:0 18px 40px -18px rgba(0,0,0,.35);background:#fff;width:100%;height:auto}
+.cap{font-size:14px;color:var(--soft);margin-top:10px}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+@media(max-width:900px){.tool .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* darter bench */
+.bench{border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.5vw,28px);background:var(--bg)}
+.big{display:inline-block;background:var(--yel);color:#101418;font-weight:800;font-size:clamp(32px,4vw,46px);line-height:1;padding:10px 14px;border-radius:10px}
+.bench h3{margin:16px 0 4px;font-size:17px}
+.row{display:grid;grid-template-columns:9em minmax(0,1fr) 3.6em;gap:12px;align-items:center;margin:10px 0;font-size:15px}
+.row>span:first-child{white-space:nowrap}
+@media(max-width:480px){.row{grid-template-columns:7.6em minmax(0,1fr) 3.4em;gap:8px;font-size:14px}}
+.bar{height:22px;border-radius:6px;background:var(--line)}
+.bar i{display:block;height:100%;border-radius:6px;background:var(--c)}
+.row.dim .bar i{background:var(--soft)}
+.row>span:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+pre{background:#101418;color:#e8edf2;border-radius:12px;padding:14px 16px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;margin:16px 0 0}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;font-size:15px;color:var(--soft)}
+footer a{font-weight:700;color:var(--ink)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/favicon.png" width="24" height="24" alt="">Cukkoo</a>
+    <div class="links">
+      <a href="#darter">Darter</a><a href="#openrecover">OpenRecover</a><a href="#seekr">Seekr</a><a href="#deckpress">Deckpress</a>
+    </div>
+    <div class="lang" role="group" aria-label="Dil / Language">
+      <button id="lang-tr" type="button" data-set="tr" aria-pressed="true">TR</button>
+      <button id="lang-en" type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1><span class="tr">Hızlı, ücretsiz, açık kaynak araçlar</span><span class="en">Fast, free, open-source tools</span></h1>
+      <p class="lead"><span class="tr">Dosya kopyalama, veri kurtarma, dosya içinde arama ve kart tasarımı için yaptığım dört araç. Hepsi ücretsiz, hepsinin kodu GitHub'da.</span><span class="en">Four tools I made for copying files, recovering data, searching inside files and designing cards. All free, all with their code on GitHub.</span></p>
+      <div class="facts">
+        <span>Windows</span><span class="tr">Tarayıcı</span><span class="en">Browser</span><span>Rust</span><span>MIT</span><span class="tr">Türkçe ve İngilizce</span><span class="en">Turkish and English</span>
+      </div>
+    </div>
+    <div class="tiles">
+      <a class="tile" href="#darter" style="--c:#3b4fc4"><img src="img/darter.png" alt="" width="96" height="96"><span><b>Darter</b><small class="tr">Hızlı kopyalama</small><small class="en">Fast file copy</small></span></a>
+      <a class="tile" href="#openrecover" style="--c:#c2410c"><img src="img/openrecover.png" alt="" width="96" height="96"><span><b>OpenRecover</b><small class="tr">Dosya kurtarma</small><small class="en">File recovery</small></span></a>
+      <a class="tile" href="#seekr" style="--c:#0f6f9e"><img src="img/seekr.png" alt="" width="96" height="96"><span><b>Seekr</b><small class="tr">Dosya içinde arama</small><small class="en">Search in files</small></span></a>
+      <a class="tile" href="#deckpress" style="--c:#2b2b2e"><img src="img/deckpress.png" alt="" width="96" height="96"><span><b>Deckpress</b><small class="tr">Kart tasarımı</small><small class="en">Card design</small></span></a>
+    </div>
+  </div>
+</header>
+
+<section class="band tool" id="darter" style="--c:#3b4fc4">
+  <div class="wrap">
+    <div>
+      <div class="head"><img src="img/darter.png" alt="Darter logo" width="64" height="64"><div><h2>Darter</h2><div class="meta">v0.6.3 · Windows · Rust · MIT</div></div></div>
+      <p class="lead"><span class="tr">Windows için hızlı, paralel bir dosya kopyalama aracı. Binlerce küçük dosyalı klasörlerde hızlı olmak için yapıldı.</span><span class="en">A fast, parallel file copy tool for Windows, built to be fast on folders with thousands of small files.</span></p>
+      <ul class="tr">
+        <li>Sağ tık menüsünde <b>Darter ile yapıştır</b></li>
+        <li>İlerleme, hız, kalan süre ve İptal düğmesi olan kopyalama penceresi</li>
+        <li>Kopyalanamayan dosyada sorar: tekrar dene, atla ya da iptal; gerekirse yönetici olarak devam eder</li>
+        <li>Büyük dosyalar için kendi kopyalama motoru, isteğe bağlı xxh3 doğrulama</li>
+        <li>Yönetici izni istemeyen kurulum, Türkçe veya İngilizce menü</li>
+      </ul>
+      <ul class="en">
+        <li><b>Paste with Darter</b> in the right-click menu</li>
+        <li>Copy window with progress, speed, time remaining and Cancel</li>
+        <li>Asks when a file can't be copied: try again, skip or cancel; can continue as administrator</li>
+        <li>Its own engine for large files, optional xxh3 verification</li>
+        <li>Installer needs no admin rights; menu in English or Turkish</li>
+      </ul>
+      <div class="btns">
+        <a class="btn main" href="https://github.com/Cukkoo12/Darter/releases/latest"><span class="tr">İndir</span><span class="en">Download</span></a>
+        <a class="btn" href="https://github.com/Cukkoo12/Darter">GitHub</a>
+      </div>
+    </div>
+    <div>
+      <div class="bench">
+        <span class="big"><span class="tr">%14 daha hızlı</span><span class="en">14% faster</span></span>
+        <p style="margin-top:12px"><span class="tr">100.000 küçük dosyada (4 KB, toplam 409,6 MB) robocopy /MT:8'e göre, 3 çalıştırmanın medyanı.</span><span class="en">than robocopy /MT:8 on 100,000 small files (4 KB, 409.6 MB in total), median of 3 runs.</span></p>
+        <h3><span class="tr">Süre, saniye (az olan iyi)</span><span class="en">Time in seconds (lower is better)</span></h3>
+        <div class="row"><span>Darter 0.5.0</span><div class="bar"><i style="width:86.6%"></i></div><span><span class="tr">36,11</span><span class="en">36.11</span></span></div>
+        <div class="row dim"><span>robocopy /MT:8</span><div class="bar"><i style="width:100%"></i></div><span><span class="tr">41,70</span><span class="en">41.70</span></span></div>
+        <p class="note"><span class="tr">i5-12450H, NVMe SSD, Windows 11, sıcak önbellek. Sonuçlar donanıma ve antivirüs ayarlarına göre değişir; repodaki betiklerle kendi makinende ölçebilirsin.</span><span class="en">i5-12450H, NVMe SSD, Windows 11, warm cache. Results depend on hardware and antivirus settings; the scripts in the repo measure it on your own machine.</span></p>
+        <pre>darter D:\Photos E:\Photos --update --verify</pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band tool" id="openrecover" style="--c:#c2410c">
+  <div class="wrap">
+    <div>
+      <div class="head"><img src="img/openrecover.png" alt="OpenRecover logo" width="64" height="64"><div><h2>OpenRecover</h2><div class="meta">v0.2.1 · Windows, Linux · Rust · MIT</div></div></div>
+      <p class="lead"><span class="tr">SSD, HDD, USB bellek, SD kart ve disk imajları için ücretsiz veri kurtarma. Boyut ya da dosya sınırı yok, ücretli sürüm yok.</span><span class="en">Free data recovery for SSDs, HDDs, USB drives, SD cards and disk images. No size or file limits, no paid tier.</span></p>
+      <ul class="tr">
+        <li>NTFS, exFAT, FAT32 ve ext2/3/4 dosya sistemleri, klasör ağacıyla birlikte</li>
+        <li>Derin tarama: dosya imzalarından fotoğraf, video, ses ve belge kurtarma</li>
+        <li>Kurtarmadan önce canlı önizleme</li>
+        <li>7 arayüz dili, Türkçe dahil</li>
+        <li>İlk gerçek denemede kendi SSD'mden 268.000'den fazla silinmiş dosya (yaklaşık 40 GB) kurtardı</li>
+      </ul>
+      <ul class="en">
+        <li>NTFS, exFAT, FAT32 and ext2/3/4, with the folder tree rebuilt</li>
+        <li>Deep scan: recovers photos, video, audio and documents from file signatures</li>
+        <li>Live preview before you recover</li>
+        <li>7 interface languages</li>
+        <li>Its first real run, on my own SSD, recovered 268,000+ deleted files (about 40 GB)</li>
+      </ul>
+      <div class="btns">
+        <a class="btn main" href="https://apps.microsoft.com/detail/9p7107gzt7rv">Microsoft Store</a>
+        <a class="btn" href="https://github.com/Cukkoo12/OpenRecover/releases/latest"><span class="tr">İndir (.exe)</span><span class="en">Download (.exe)</span></a>
+        <a class="btn" href="https://cukkoo12.github.io/OpenRecover/"><span class="tr">Web sitesi</span><span class="en">Website</span></a>
+        <a class="btn" href="https://github.com/Cukkoo12/OpenRecover">GitHub</a>
+      </div>
+    </div>
+    <div>
+      <img class="shot" data-tr="img/openrecover-tr.webp" data-en="img/openrecover-en.webp" src="img/openrecover-tr.webp" width="1200" height="781" alt="OpenRecover sonuç ekranı ve önizleme" data-alt-en="OpenRecover results screen with preview" data-alt-tr="OpenRecover sonuç ekranı ve önizleme" loading="lazy">
+      <p class="cap"><span class="tr">Bulunan dosyalar ve canlı önizleme</span><span class="en">Found files and live preview</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="band tool" id="seekr" style="--c:#0f6f9e">
+  <div class="wrap">
+    <div>
+      <div class="head"><img src="img/seekr.png" alt="Seekr logo" width="64" height="64"><div><h2>Seekr</h2><div class="meta">v0.5.1 · Windows · Rust · MIT</div></div></div>
+      <p class="lead"><span class="tr">Dosyalarının içinde arayan, tamamen yerel ve çevrimdışı çalışan masaüstü arama aracı. Türkçe belgeler için tasarlandı.</span><span class="en">A local, offline desktop app that searches inside your files. Built to work well on Turkish documents.</span></p>
+      <ul class="tr">
+        <li>Kelime araması ile anlam aramasını birleştirir</li>
+        <li>PDF, Word, metin dosyaları ve OCR ile resimler</li>
+        <li>Türkçe'ye duyarlı: calisma, ÇALIŞMA ve çalışma aynı sonucu bulur</li>
+        <li>Yalnızca CPU, her şey tek bir SQLite dosyasında; verilerin bilgisayarından çıkmaz</li>
+        <li>Klavyeyle kullanılan sade arayüz, Türkçe ve İngilizce</li>
+      </ul>
+      <ul class="en">
+        <li>Combines keyword search with semantic search</li>
+        <li>PDF, Word, text files, and images through OCR</li>
+        <li>Turkish-aware: calisma, ÇALIŞMA and çalışma find the same results</li>
+        <li>CPU only, everything in one SQLite file; your data never leaves your machine</li>
+        <li>Quiet, keyboard-friendly interface in English and Turkish</li>
+      </ul>
+      <div class="btns">
+        <a class="btn main" href="https://github.com/Cukkoo12/Seekr/releases/latest"><span class="tr">İndir</span><span class="en">Download</span></a>
+        <a class="btn" href="https://github.com/Cukkoo12/Seekr">GitHub</a>
+      </div>
+    </div>
+    <div>
+      <img class="shot" data-tr="img/seekr-tr.gif" data-en="img/seekr-en.gif" src="img/seekr-tr.gif" width="800" height="418" alt="Seekr çalışırken" data-alt-en="Seekr searching" data-alt-tr="Seekr çalışırken" loading="lazy">
+      <p class="cap"><span class="tr">Arama sonuçları: önce alıntı, sonra dosya</span><span class="en">Search results: passages first, files second</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="band tool" id="deckpress" style="--c:#2b2b2e">
+  <div class="wrap">
+    <div>
+      <div class="head"><img src="img/deckpress.png" alt="Deckpress logo" width="64" height="64"><div><h2>Deckpress</h2><div class="meta">v1.0.0 · <span class="tr">Tarayıcı</span><span class="en">Browser</span> · React · MIT</div></div></div>
+      <p class="lead"><span class="tr">Tabloyu baskıya hazır oyun kartlarına çevirir, doğrudan tarayıcıda. Kendi kart ve masa oyununu tasarlayanlar için.</span><span class="en">Turns a spreadsheet into print-ready playing cards, right in the browser. For people designing their own card and board games.</span></p>
+      <ul class="tr">
+        <li>CSV, Excel ya da yapıştırılan hücreler; her satır bir kart</li>
+        <li>Tek şablon tasarla, <code>{{name}}</code> ile sütunlara bağla</li>
+        <li>Taşma payı ve kesim işaretli PDF, kart başına PNG, Tabletop Simulator</li>
+        <li>Sunucu yok, hesap yok; ilk ziyaretten sonra internetsiz çalışır</li>
+      </ul>
+      <ul class="en">
+        <li>CSV, Excel or pasted cells; each row is a card</li>
+        <li>Design one template and bind it to columns with <code>{{name}}</code></li>
+        <li>PDF with bleed and crop marks, a PNG per card, Tabletop Simulator</li>
+        <li>No server, no account; works offline after the first visit</li>
+      </ul>
+      <div class="btns">
+        <a class="btn main wide" href="https://cukkoo12.github.io/Deckpress/"><span class="tr">Hemen aç</span><span class="en">Open it now</span></a>
+        <a class="btn" href="https://sidelingtree900.itch.io/deckpress">itch.io</a>
+        <a class="btn" href="https://github.com/Cukkoo12/Deckpress">GitHub</a>
+      </div>
+    </div>
+    <div>
+      <img class="shot" data-tr="img/deckpress-tr.webp" data-en="img/deckpress-en.webp" src="img/deckpress-tr.webp" width="1200" height="750" alt="Deckpress tasarım ekranı" data-alt-en="Deckpress design view" data-alt-tr="Deckpress tasarım ekranı" loading="lazy">
+      <p class="cap"><span class="tr">Tasarım ekranı: kart, katmanlar ve ayarlar</span><span class="en">Design view: the card, its layers and settings</span></p>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p><span class="tr">Bütün araçlar MIT lisanslı ve kaynak kodları açık.</span><span class="en">Every tool is MIT licensed with its source code open.</span></p>
+    <p>Musa Turhan · <a href="https://github.com/Cukkoo12">github.com/Cukkoo12</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  const root = document.documentElement;
+  const set = l => {
+    root.dataset.l = l;
+    root.lang = l;
+    document.title = l === 'tr' ? 'Cukkoo araçları' : 'Cukkoo tools';
+    document.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', b.dataset.set === l));
+    document.querySelectorAll('img[data-tr]').forEach(i => {
+      i.src = i.dataset[l];
+      i.alt = i.getAttribute('data-alt-' + l) || i.alt;
+    });
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  };
+  let start = 'tr';
+  try {
+    const saved = localStorage.getItem('lang');
+    if (saved === 'tr' || saved === 'en') start = saved;
+    else if (!(navigator.language || '').toLowerCase().startsWith('tr')) start = 'en';
+  } catch (e) {}
+  set(start);
+  document.querySelectorAll('[data-set]').forEach(b => b.addEventListener('click', () => set(b.dataset.set)));
+}
+</script>
+</body>
+</html>
