@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cukkoo araçları</title>
-<meta name="claude:search" content="A bilingual Turkish and English showcase site for four open-source tools: Darter, OpenRecover, Seekr and Deckpress. Each tool has a short description, its main features, a screenshot or benchmark and download links. White and ink layout with coloured tool tiles, smooth scroll animations and a language switch.">
-<meta name="description" content="Darter, OpenRecover, Seekr ve Deckpress: Windows ve tarayıcı için ücretsiz, açık kaynak araçlar. Free, open-source tools for Windows and the browser.">
+<meta name="claude:search" content="A bilingual Turkish and English showcase site for five open-source tools: Darter, OpenRecover, Seekr, Deckpress and ctxproof. Each tool has a short description, its main features, a screenshot or terminal example and download links, plus a bar-chart speed comparison of Darter against Explorer, robocopy, TeraCopy and FastCopy. White and ink layout with coloured tool tiles, smooth scroll animations and a language switch.">
+<meta name="description" content="Darter, OpenRecover, Seekr, Deckpress ve ctxproof: ücretsiz, açık kaynak araçlar. Free, open-source tools by Cukkoo.">
 <meta name="theme-color" content="#101418">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,7 +48,7 @@ nav .ind{position:absolute;left:0;top:50%;height:36px;width:0;border-radius:9px;
 [data-l=en] .lang:before{translate:100% 0}
 .lang button{position:relative;flex:1;display:flex;align-items:center;justify-content:center;font:800 14px Manrope,system-ui,sans-serif;border:0;background:transparent;color:var(--ink);min-height:36px;cursor:pointer;border-radius:8px;transition:color .3s}
 .lang button[aria-pressed=true]{color:var(--btnInk)}
-@media(max-width:760px){nav .links{display:none}}
+@media(max-width:880px){nav .links{display:none}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;isolation:isolate}
@@ -85,6 +85,8 @@ nav .ind{position:absolute;left:0;top:50%;height:36px;width:0;border-radius:9px;
 .tile small{font-size:14px;opacity:.88;display:block;margin-top:4px;white-space:nowrap}
 .tile .go{position:absolute;right:clamp(14px,2vw,24px);top:clamp(14px,2vw,24px);z-index:1;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;font-weight:800;opacity:0;translate:-6px 6px;transition:opacity .35s,translate .5s var(--spring)}
 .tile:hover .go,.tile:focus-visible .go{opacity:1;translate:0 0}
+.tile.wide{grid-column:span 2;aspect-ratio:auto;flex-direction:row;align-items:center;justify-content:flex-start;min-height:clamp(96px,11vw,132px)}
+.tile.wide img{width:clamp(48px,6vw,72px)}
 .tile:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
 @media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 
@@ -142,7 +144,7 @@ code{font-size:.92em;background:color-mix(in srgb,var(--c) 14%,transparent);padd
 @media(max-width:480px){.row{grid-template-columns:7.6em minmax(0,1fr) 3.4em;gap:8px;font-size:14px}}
 .bar{height:24px;border-radius:7px;background:var(--line);overflow:hidden}
 .bar i{display:block;height:100%;border-radius:7px;background:var(--c);transform-origin:left;position:relative;overflow:hidden}
-.row:first-of-type .bar i:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);translate:-100% 0;animation:sheen 2.6s ease-in-out 2s infinite}
+.row.hi .bar i:after,.bench .row:first-of-type .bar i:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);translate:-100% 0;animation:sheen 2.6s ease-in-out 2s infinite}
 @keyframes sheen{60%,100%{translate:100% 0}}
 .row.dim .bar i{background:var(--soft)}
 .row>span:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:800}
@@ -150,6 +152,25 @@ pre{background:#101418;color:#e8edf2;border-radius:12px;padding:14px 16px;font-s
 pre .ps{color:var(--yel);font-weight:700}
 .caret{display:inline-block;width:.55em;height:1.15em;vertical-align:-.22em;background:#e8edf2;margin-left:2px;animation:blink 1.05s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
+
+/* speed comparison */
+.speed{background:var(--alt);position:relative;overflow:clip}
+.speed .top{max-width:720px}
+.speed .top p{font-size:19px;color:var(--soft);margin-top:14px}
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:clamp(24px,3vw,40px);align-items:start}
+@media(max-width:900px){.charts{grid-template-columns:minmax(0,1fr)}}
+.chart{border:1px solid var(--line);border-radius:18px;padding:clamp(16px,2.5vw,30px);background:var(--bg);box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.chart h3{margin:0 0 4px;font-size:19px}
+.chart .sub{font-size:14px;color:var(--soft);font-weight:600}
+.chart h4{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin:22px 0 0;font-size:15px}
+.chart h4 small{font-weight:600;color:var(--soft);font-size:13px;display:block}
+.chart h4 .x{flex:none;background:var(--yel);color:#101418;border-radius:8px;padding:2px 8px;font-weight:800;font-variant-numeric:tabular-nums}
+.chart .row{margin:8px 0}
+.js .chart .bar i{transform:scaleX(0);transition:transform 1.6s var(--ease) .35s}
+.js .chart .row.dim .bar i{transition-delay:.55s}
+.js .chart.in .bar i{transform:none}
+.term2 .ok{color:#4ade80;font-weight:700}.term2 .bad{color:#f87171;font-weight:700}.term2 .mut{color:#a7b1bb}
+li:nth-child(7){--i:6}
 
 /* closing */
 .outro{text-align:center}
@@ -201,7 +222,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
   *,*:before,*:after{animation:none!important;transition:none!important}
   .js [data-r],.js .tool li,.js .head img,.js .shotwrap{opacity:1;transform:none;translate:none;clip-path:none}
   .js .shotwrap .shot{scale:1}
-  .js .bar i{transform:none}
+  .js .bar i,.js .chart .bar i{transform:none}
   .glow{translate:none}
 }
 </style>
@@ -213,7 +234,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     <a class="brand" href="#top"><img src="img/favicon.png" width="24" height="24" alt="">Cukkoo</a>
     <div class="links">
       <span class="ind" aria-hidden="true"></span>
-      <a href="#darter" data-c="#3b4fc4">Darter</a><a href="#openrecover" data-c="#c2410c">OpenRecover</a><a href="#seekr" data-c="#0f6f9e">Seekr</a><a href="#deckpress" data-c="#8a8a90">Deckpress</a>
+      <a href="#darter" data-c="#3b4fc4">Darter</a><a href="#openrecover" data-c="#c2410c">OpenRecover</a><a href="#seekr" data-c="#0f6f9e">Seekr</a><a href="#deckpress" data-c="#8a8a90">Deckpress</a><a href="#ctxproof" data-c="#15803d">ctxproof</a>
     </div>
     <div class="lang" role="group" aria-label="Dil / Language">
       <button id="lang-tr" type="button" data-set="tr" aria-pressed="true">TR</button>
@@ -232,9 +253,9 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
         <span class="tr"><span class="w" style="--i:0">Hızlı,</span> <span class="w" style="--i:1">ücretsiz,</span> <span class="w hl" style="--i:2">açık kaynak</span> <span class="w" style="--i:3">araçlar</span></span>
         <span class="en"><span class="w" style="--i:0">Fast,</span> <span class="w" style="--i:1">free,</span> <span class="w hl" style="--i:2">open-source</span> <span class="w" style="--i:3">tools</span></span>
       </h1>
-      <p class="lead" data-r style="--d:.45s"><span class="tr">Dosya kopyalama, veri kurtarma, dosya içinde arama ve kart tasarımı için yaptığım dört araç. Hepsi ücretsiz, hepsinin kodu GitHub'da.</span><span class="en">Four tools I made for copying files, recovering data, searching inside files and designing cards. All free, all with their code on GitHub.</span></p>
+      <p class="lead" data-r style="--d:.45s"><span class="tr">Dosya kopyalama, veri kurtarma, dosya içinde arama, kart tasarımı ve yapay zekâ kod ajanlarını denetlemek için yaptığım beş araç. Hepsi ücretsiz, hepsinin kodu GitHub'da.</span><span class="en">Five tools I made for copying files, recovering data, searching inside files, designing cards and keeping AI coding agents honest. All free, all with their code on GitHub.</span></p>
       <div class="stats" data-r style="--d:.6s">
-        <div><b class="num" data-to="4">4</b><span class="tr">açık kaynak araç</span><span class="en">open-source tools</span></div>
+        <div><b class="num" data-to="5">5</b><span class="tr">açık kaynak araç</span><span class="en">open-source tools</span></div>
         <div><b><span class="tr"><span class="num" data-to="268000" data-loc="tr">268.000</span>+</span><span class="en"><span class="num" data-to="268000" data-loc="en">268,000</span>+</span></b><span class="tr">dosya kurtardı, OpenRecover</span><span class="en">files recovered, OpenRecover</span></div>
         <div><b><span class="tr">%<span class="num" data-to="14">14</span></span><span class="en"><span class="num" data-to="14">14</span>%</span></b><span class="tr">robocopy'den hızlı, Darter</span><span class="en">faster than robocopy, Darter</span></div>
         <div><b><span class="tr">%<span class="num" data-to="100">100</span></span><span class="en"><span class="num" data-to="100">100</span>%</span></b><span class="tr">ücretsiz</span><span class="en">free</span></div>
@@ -245,6 +266,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
       <a class="tile" href="#openrecover" style="--c:#c2410c;--i:1;--r:5deg"><span class="go" aria-hidden="true">↓</span><img src="img/openrecover.png" alt="" width="96" height="96"><span><b>OpenRecover</b><small class="tr">Dosya kurtarma</small><small class="en">File recovery</small></span></a>
       <a class="tile" href="#seekr" style="--c:#0f6f9e;--i:2;--r:4deg"><span class="go" aria-hidden="true">↓</span><img src="img/seekr.png" alt="" width="96" height="96"><span><b>Seekr</b><small class="tr">Dosya içinde arama</small><small class="en">Search in files</small></span></a>
       <a class="tile" href="#deckpress" style="--c:#2b2b2e;--i:3;--r:-5deg"><span class="go" aria-hidden="true">↓</span><img src="img/deckpress.png" alt="" width="96" height="96"><span><b>Deckpress</b><small class="tr">Kart tasarımı</small><small class="en">Card design</small></span></a>
+      <a class="tile wide" href="#ctxproof" style="--c:#15803d;--i:4;--r:3deg"><span class="go" aria-hidden="true">↓</span><img src="img/ctxproof.svg" alt="" width="96" height="96"><span><b>ctxproof</b><small class="tr">Yapay zekâ ajanı denetimi</small><small class="en">Checks for AI coding agents</small></span></a>
     </div>
   </div>
 </header>
@@ -263,6 +285,10 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
       <span class="item"><span class="tr">Türkçe</span><span class="en">Turkish</span></span>
       <span class="item">English</span>
       <span class="item">itch.io</span>
+      <span class="item">macOS</span>
+      <span class="item">MCP</span>
+      <span class="item"><span class="tr">Android telefon</span><span class="en">Android phones</span></span>
+      <span class="item">Claude Code</span>
       <span class="item">GitHub</span>
     </div>
   </div>
@@ -271,20 +297,24 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="darter" style="--c:#3b4fc4">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img src="img/darter.png" alt="Darter logo" width="64" height="64"><div><h2>Darter</h2><div class="meta">v0.6.3 · Windows · Rust · MIT</div></div></div>
+      <div class="head"><img src="img/darter.png" alt="Darter logo" width="64" height="64"><div><h2>Darter</h2><div class="meta">v0.6.4 · Windows · Rust · MIT</div></div></div>
       <p class="lead"><span class="tr">Windows için hızlı, paralel bir dosya kopyalama aracı. Binlerce küçük dosyalı klasörlerde hızlı olmak için yapıldı.</span><span class="en">A fast, parallel file copy tool for Windows, built to be fast on folders with thousands of small files.</span></p>
       <ul class="tr">
         <li>Sağ tık menüsünde <b>Darter ile yapıştır</b></li>
         <li>İlerleme, hız, kalan süre ve İptal düğmesi olan kopyalama penceresi</li>
         <li>Kopyalanamayan dosyada sorar: tekrar dene, atla ya da iptal; gerekirse yönetici olarak devam eder</li>
+        <li><b>Yeni (0.6.4):</b> USB ile bağlı Android telefona ve telefondan kopyalar (MTP); 295 MB'lık testte Gezgin 58,1 sn, Darter 12,6 sn</li>
         <li>Büyük dosyalar için kendi kopyalama motoru, isteğe bağlı xxh3 doğrulama</li>
+        <li>Gerçek bir oyun klasöründe (Cyberpunk, 76 GB, yaklaşık 5.100 dosya), bir arkadaşımın bilgisayarında: Gezgin yaklaşık 150 sn, Darter 0.6.4 yaklaşık 132 sn</li>
         <li>Yönetici izni istemeyen kurulum, Türkçe veya İngilizce menü</li>
       </ul>
       <ul class="en">
         <li><b>Paste with Darter</b> in the right-click menu</li>
         <li>Copy window with progress, speed, time remaining and Cancel</li>
         <li>Asks when a file can't be copied: try again, skip or cancel; can continue as administrator</li>
+        <li><b>New in 0.6.4:</b> copies to and from an Android phone over USB (MTP); in a 295 MB test, Explorer took 58.1 s and Darter 12.6 s</li>
         <li>Its own engine for large files, optional xxh3 verification</li>
+        <li>On a real game folder (Cyberpunk, 76 GB, about 5,100 files) on a friend's PC: Explorer about 150 s, Darter 0.6.4 about 132 s</li>
         <li>Installer needs no admin rights; menu in English or Turkish</li>
       </ul>
       <div class="btns">
@@ -300,7 +330,46 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
         <div class="row"><span>Darter 0.5.0</span><div class="bar"><i style="width:86.6%"></i></div><span><span class="tr"><span class="num" data-to="36.11" data-dec="2" data-loc="tr">36,11</span></span><span class="en"><span class="num" data-to="36.11" data-dec="2" data-loc="en">36.11</span></span></span></div>
         <div class="row dim"><span>robocopy /MT:8</span><div class="bar"><i style="width:100%"></i></div><span><span class="tr"><span class="num" data-to="41.70" data-dec="2" data-loc="tr">41,70</span></span><span class="en"><span class="num" data-to="41.70" data-dec="2" data-loc="en">41.70</span></span></span></div>
         <p class="note"><span class="tr">i5-12450H, NVMe SSD, Windows 11, sıcak önbellek. Sonuçlar donanıma ve antivirüs ayarlarına göre değişir; repodaki betiklerle kendi makinende ölçebilirsin.</span><span class="en">i5-12450H, NVMe SSD, Windows 11, warm cache. Results depend on hardware and antivirus settings; the scripts in the repo measure it on your own machine.</span></p>
+        <p class="note"><a href="#hiz"><b><span class="tr">Tüm araçlarla karşılaştırma ↓</span><span class="en">Compared with every tool ↓</span></b></a></p>
         <pre class="term"><span class="ps">&gt;</span> <span class="t">darter D:\Photos E:\Photos --update --verify</span><span class="caret" aria-hidden="true"></span></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band speed" id="hiz" data-nav="darter" style="--c:#3b4fc4">
+  <div class="wrap">
+    <div class="top" data-r>
+      <h2><span class="tr">Hız karşılaştırması</span><span class="en">Speed comparison</span></h2>
+      <p><span class="tr">Aynı dosyaları Darter ve başka araçlarla kopyaladım. Çubuklar süreyi gösterir: kısa olan daha hızlı.</span><span class="en">I copied the same files with Darter and with other tools. The bars show time: shorter is faster.</span></p>
+    </div>
+    <div class="charts">
+      <div class="chart" data-r>
+        <h3><span class="tr">100.000 küçük dosya</span><span class="en">100,000 small files</span></h3>
+        <p class="sub"><span class="tr">4 KB, toplam 409,6 MB · saniye</span><span class="en">4 KB each, 409.6 MB in total · seconds</span></p>
+        <div class="row hi"><span>Darter 0.5.0</span><div class="bar"><i style="width:7.0%"></i></div><span><span class="tr"><span class="num" data-to="36.11" data-dec="2" data-loc="tr">36,11</span></span><span class="en"><span class="num" data-to="36.11" data-dec="2" data-loc="en">36.11</span></span></span></div>
+        <div class="row dim"><span>robocopy /MT:8</span><div class="bar"><i style="width:8.1%"></i></div><span><span class="tr"><span class="num" data-to="41.7" data-dec="2" data-loc="tr">41,70</span></span><span class="en"><span class="num" data-to="41.7" data-dec="2" data-loc="en">41.70</span></span></span></div>
+        <div class="row dim"><span>FastCopy*</span><div class="bar"><i style="width:55.5%"></i></div><span><span class="tr"><span class="num" data-to="287.1" data-dec="1" data-loc="tr">287,1</span></span><span class="en"><span class="num" data-to="287.1" data-dec="1" data-loc="en">287.1</span></span></span></div>
+        <div class="row dim"><span>TeraCopy*</span><div class="bar"><i style="width:72.0%"></i></div><span><span class="tr"><span class="num" data-to="372.9" data-dec="1" data-loc="tr">372,9</span></span><span class="en"><span class="num" data-to="372.9" data-dec="1" data-loc="en">372.9</span></span></span></div>
+        <div class="row dim"><span><span class="tr">Gezgin</span><span class="en">Explorer</span>*</span><div class="bar"><i style="width:100.0%"></i></div><span><span class="tr"><span class="num" data-to="517.6" data-dec="1" data-loc="tr">517,6</span></span><span class="en"><span class="num" data-to="517.6" data-dec="1" data-loc="en">517.6</span></span></span></div>
+        <p class="note"><span class="tr">i5-12450H, NVMe SSD, Windows 11, sıcak önbellek. Darter ve robocopy 3 çalıştırmanın medyanı. * Tek ölçüm, varsayılan ayarlar; kesin karşılaştırma sayılmamalı.</span><span class="en">i5-12450H, NVMe SSD, Windows 11, warm cache. Darter and robocopy: median of 3 runs. * One run with default settings; don't read it as a final comparison.</span></p>
+      </div>
+      <div class="chart" data-r="right" style="--d:.12s">
+        <h3><span class="tr">Darter ve Gezgin</span><span class="en">Darter and Explorer</span></h3>
+        <p class="sub"><span class="tr">Gerçek kopyalama işleri · saniye</span><span class="en">Real copy jobs · seconds</span></p>
+        <h4><span><span class="tr">Aynı diskte 4 GB</span><span class="en">4 GB on the same disk</span></span><span class="x"><span class="tr">1,9× hızlı</span><span class="en">1.9× faster</span></span></h4>
+        <div class="row hi"><span>Darter</span><div class="bar"><i style="width:53.1%"></i></div><span><span class="tr"><span class="num" data-to="15.4" data-dec="1" data-loc="tr">15,4</span></span><span class="en"><span class="num" data-to="15.4" data-dec="1" data-loc="en">15.4</span></span></span></div>
+        <div class="row dim"><span><span class="tr">Gezgin</span><span class="en">Explorer</span></span><div class="bar"><i style="width:100.0%"></i></div><span><span class="tr"><span class="num" data-to="29" data-dec="0" data-loc="tr">29</span></span><span class="en"><span class="num" data-to="29" data-dec="0" data-loc="en">29</span></span></span></div>
+        <h4><span><span class="tr">Diskten diske, 3 × 1 GB</span><span class="en">Disk to disk, 3 × 1 GB</span><small><span class="tr">C: → D:, 2 çalıştırma</span><span class="en">C: → D:, 2 runs</span></small></span><span class="x"><span class="tr">1,5× hızlı</span><span class="en">1.5× faster</span></span></h4>
+        <div class="row hi"><span>Darter</span><div class="bar"><i style="width:68.2%"></i></div><span><span class="tr"><span class="num" data-to="28.8" data-dec="1" data-loc="tr">28,8</span></span><span class="en"><span class="num" data-to="28.8" data-dec="1" data-loc="en">28.8</span></span></span></div>
+        <div class="row dim"><span><span class="tr">Gezgin</span><span class="en">Explorer</span></span><div class="bar"><i style="width:100.0%"></i></div><span><span class="tr"><span class="num" data-to="42.2" data-dec="1" data-loc="tr">42,2</span></span><span class="en"><span class="num" data-to="42.2" data-dec="1" data-loc="en">42.2</span></span></span></div>
+        <h4><span><span class="tr">Telefona 295 MB</span><span class="en">295 MB to a phone</span><small><span class="tr">Galaxy A15, USB, 246 dosya</span><span class="en">Galaxy A15, USB, 246 files</span></small></span><span class="x"><span class="tr">4,6× hızlı</span><span class="en">4.6× faster</span></span></h4>
+        <div class="row hi"><span>Darter</span><div class="bar"><i style="width:21.7%"></i></div><span><span class="tr"><span class="num" data-to="12.6" data-dec="1" data-loc="tr">12,6</span></span><span class="en"><span class="num" data-to="12.6" data-dec="1" data-loc="en">12.6</span></span></span></div>
+        <div class="row dim"><span><span class="tr">Gezgin</span><span class="en">Explorer</span></span><div class="bar"><i style="width:100.0%"></i></div><span><span class="tr"><span class="num" data-to="58.1" data-dec="1" data-loc="tr">58,1</span></span><span class="en"><span class="num" data-to="58.1" data-dec="1" data-loc="en">58.1</span></span></span></div>
+        <h4><span><span class="tr">Cyberpunk klasörü, 76 GB</span><span class="en">Cyberpunk folder, 76 GB</span><small><span class="tr">Arkadaşımın bilgisayarı, ~5.100 dosya, yaklaşık süreler</span><span class="en">A friend's PC, ~5,100 files, approximate times</span></small></span><span class="x"><span class="tr">~%12 kısa</span><span class="en">~12% less time</span></span></h4>
+        <div class="row hi"><span>Darter</span><div class="bar"><i style="width:88.0%"></i></div><span>~<span class="tr"><span class="num" data-to="132" data-dec="0" data-loc="tr">132</span></span><span class="en"><span class="num" data-to="132" data-dec="0" data-loc="en">132</span></span></span></div>
+        <div class="row dim"><span><span class="tr">Gezgin</span><span class="en">Explorer</span></span><div class="bar"><i style="width:100.0%"></i></div><span>~<span class="tr"><span class="num" data-to="150" data-dec="0" data-loc="tr">150</span></span><span class="en"><span class="num" data-to="150" data-dec="0" data-loc="en">150</span></span></span></div>
+        <p class="note"><span class="tr">Sonuçlar diske, işlemciye ve antivirüse göre değişir. Ölçüm betikleri Darter'ın GitHub sayfasında.</span><span class="en">Results depend on the disks, the CPU and antivirus. The benchmark scripts are on Darter's GitHub page.</span></p>
       </div>
     </div>
   </div>
@@ -406,6 +475,45 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
   </div>
 </section>
 
+<section class="band tool" id="ctxproof" style="--c:#15803d">
+  <div class="wrap">
+    <div class="copy" data-r>
+      <div class="head"><img src="img/ctxproof.svg" alt="ctxproof" width="64" height="64"><div><h2>ctxproof</h2><div class="meta">v0.4.2 · Windows, macOS, Linux · Rust · MIT</div></div></div>
+      <p class="lead"><span class="tr">Yapay zekâ kod ajanları (Claude Code, Codex, Cursor, Gemini CLI) için denetim aracı. Eskimiş belgeleri, uydurulmuş dosya yollarını ve bayatlamış "testler geçti" iddialarını yakalar.</span><span class="en">A checking tool for AI coding agents (Claude Code, Codex, Cursor, Gemini CLI). It catches rotting docs, made-up file paths and stale "all tests passed" claims.</span></p>
+      <ul class="tr">
+        <li><code>AGENTS.md</code>, <code>CLAUDE.md</code>, README gibi belgelerde silinmiş dosyaları, kaymış <code>#L</code> satır bağlantılarını ve artık olmayan komutları bulur; kayan bağlantıları kendisi düzeltir</li>
+        <li>Ajanın cevabındaki dosya yollarını, sembolleri ve test iddialarını repoya karşı kontrol eder</li>
+        <li>Testleri blake3 makbuzuyla kaydeder; sonra bir dosya değişirse makbuz bayat sayılır</li>
+        <li>Diff'te yalnız değişen satırlara bakar: unutulmuş debug satırları, anahtar ve şifre kalıpları</li>
+        <li>Dosyanın tamamı yerine tek bir fonksiyonu okutan sembol haritası (tree-sitter, 9 dil)</li>
+        <li>7 araçlı MCP sunucusu, JSON ve SARIF çıktısıyla CI desteği</li>
+      </ul>
+      <ul class="en">
+        <li>Finds deleted files, shifted <code>#L</code> line links and commands that no longer exist in <code>AGENTS.md</code>, <code>CLAUDE.md</code>, READMEs and more; fixes shifted links itself</li>
+        <li>Checks the file paths, symbols and test claims in an agent's reply against the repo</li>
+        <li>Records test runs with a blake3 receipt; any later edit marks the receipt stale</li>
+        <li>Reviews only the edited lines of a diff: leftover debug calls, key and password patterns</li>
+        <li>A symbol map that lets an agent read one function instead of a whole file (tree-sitter, 9 languages)</li>
+        <li>MCP server with 7 tools, plus JSON and SARIF output for CI</li>
+      </ul>
+      <div class="btns">
+        <a class="btn main" href="https://github.com/Cukkoo12/ctxproof/releases/latest"><span class="tr">İndir</span><span class="en">Download</span></a>
+        <a class="btn" href="https://github.com/Cukkoo12/ctxproof"><span>GitHub</span></a>
+      </div>
+    </div>
+    <div data-r="right" style="--d:.15s">
+      <pre class="term2"><span class="ps">&gt;</span> ctxproof verify -- cargo test --locked
+<span class="ok">[PASS]</span> verify: `cargo test --locked` passed in 4850 ms <span class="mut">(receipt recorded)</span>
+
+<span class="ps">&gt;</span> ctxproof check-claims --text 'Updated `src/claims.rs` (`VerificationReceipt::bogus`) and `src/ghost.rs`.'
+<span class="bad">[FAIL]</span> check-claims: checked claims text (2 errors, 0 warnings)
+  - <span class="bad">[error]</span> claimed path `src/ghost.rs` does not exist in repository
+  - <span class="bad">[error]</span> type or module `VerificationReceipt` exists in repo, but qualified symbol `VerificationReceipt::bogus` was not found</pre>
+      <p class="cap"><span class="tr">Ajanın cevabındaki uydurulmuş dosya ve olmayan metot, cevap gitmeden yakalanıyor</span><span class="en">A made-up file and a method that doesn't exist, caught before the reply goes out</span></p>
+    </div>
+  </div>
+</section>
+
 <section class="band outro">
   <div class="wrap" data-r="zoom">
     <h2><span class="tr">Hepsi ücretsiz. Birini dene.</span><span class="en">All free. Try one.</span></h2>
@@ -415,6 +523,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
       <a href="#openrecover"><img src="img/openrecover.png" alt="" width="76" height="76">OpenRecover</a>
       <a href="#seekr"><img src="img/seekr.png" alt="" width="76" height="76">Seekr</a>
       <a href="#deckpress"><img src="img/deckpress.png" alt="" width="76" height="76">Deckpress</a>
+      <a href="#ctxproof"><img src="img/ctxproof.svg" alt="" width="76" height="76">ctxproof</a>
     </div>
   </div>
 </section>
@@ -469,11 +578,11 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
   document.querySelector('nav .links').addEventListener('pointerleave', () => moveTo(active));
   const secIO = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return;
-    active = links.find(a => a.hash === '#' + e.target.id) || null;
+    active = links.find(a => a.hash === '#' + (e.target.dataset.nav || e.target.id)) || null;
     links.forEach(a => a.setAttribute('aria-current', a === active));
     moveTo(active);
   }), { rootMargin: '-45% 0px -50% 0px' });
-  document.querySelectorAll('header.hero, .tool, .outro').forEach(s => secIO.observe(s));
+  document.querySelectorAll('header.hero, .tool, .speed, .outro').forEach(s => secIO.observe(s));
   addEventListener('resize', () => moveTo(active));
 
   document.querySelectorAll('[data-set]').forEach(b => b.addEventListener('click', () => {
@@ -539,7 +648,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 
     /* scroll: progress, nav shadow, section glow parallax */
     const nav = document.querySelector('nav');
-    const tools = [...document.querySelectorAll('.tool')];
+    const tools = [...document.querySelectorAll('.tool, .speed')];
     let ticking = false;
     const onScroll = () => {
       if (ticking) return;
