@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cukkoo araçları</title>
-<meta name="claude:search" content="A bilingual Turkish and English showcase site for six open-source tools (Darter, OpenRecover, Seekr, Deckpress, ctxproof and FocusDim) and a section on Minecraft mods led by Sound Culling. Each tool has a short description, its main features, a screenshot or terminal example and download links, cards for smaller mods, plus a bar-chart speed comparison of Darter against Explorer, robocopy, TeraCopy and FastCopy. White and ink layout with coloured tool tiles, smooth scroll animations and a language switch.">
+<meta name="claude:search" content="A bilingual Turkish and English showcase site for six open-source tools (Darter, OpenRecover, Seekr, Deckpress, ctxproof and FocusDim) and a section on Minecraft mods led by Sound Culling. Each tool has a short description, its main features, a screenshot or terminal example and download links, cards for smaller mods, plus a bar-chart speed comparison of Darter against Explorer, robocopy, TeraCopy and FastCopy (100,000 small files, 9 alternating rounds). White and ink layout with coloured tool tiles, smooth scroll animations and a language switch.">
 <meta name="description" content="Darter, OpenRecover, Seekr, Deckpress, ctxproof, FocusDim ve Minecraft modları: ücretsiz, açık kaynak araçlar. Free, open-source tools by Cukkoo.">
 <meta name="theme-color" content="#101418">
 <link rel="icon" href="img/favicon.png">
@@ -280,7 +280,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
       <div class="stats" data-r style="--d:.6s">
         <div><b class="num" data-to="6">6</b><span class="tr">açık kaynak araç</span><span class="en">open-source tools</span></div>
         <div><b><span class="tr"><span class="num" data-to="268000" data-loc="tr">268.000</span>+</span><span class="en"><span class="num" data-to="268000" data-loc="en">268,000</span>+</span></b><span class="tr">dosya kurtardı, OpenRecover</span><span class="en">files recovered, OpenRecover</span></div>
-        <div><b><span class="tr">%<span class="num" data-to="14">14</span></span><span class="en"><span class="num" data-to="14">14</span>%</span></b><span class="tr">robocopy'den hızlı, Darter</span><span class="en">faster than robocopy, Darter</span></div>
+        <div><b><span class="tr"><span class="num" data-to="1.7" data-dec="1" data-loc="tr">1,7</span>×</span><span class="en"><span class="num" data-to="1.7" data-dec="1" data-loc="en">1.7</span>×</span></b><span class="tr">FastCopy'den hızlı, Darter</span><span class="en">faster than FastCopy, Darter</span></div>
         <div><b><span class="tr"><span class="num" data-to="500000" data-loc="tr">500.000</span>+</span><span class="en"><span class="num" data-to="500000" data-loc="en">500,000</span>+</span></b><span class="tr">Minecraft modu indirmesi</span><span class="en">Minecraft mod downloads</span></div>
       </div>
     </div>
@@ -325,13 +325,14 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="darter" style="--c:#3b4fc4">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img src="img/darter.png" alt="Darter logo" width="64" height="64"><div><h2>Darter</h2><div class="meta">v0.6.4 · Windows · Rust · MIT</div></div></div>
+      <div class="head"><img src="img/darter.png" alt="Darter logo" width="64" height="64"><div><h2>Darter</h2><div class="meta">v0.7.0 · Windows · Rust · MIT</div></div></div>
       <p class="lead"><span class="tr">Windows için hızlı, paralel bir dosya kopyalama aracı. Binlerce küçük dosyalı klasörlerde hızlı olmak için yapıldı.</span><span class="en">A fast, parallel file copy tool for Windows, built to be fast on folders with thousands of small files.</span></p>
       <ul class="tr">
         <li>Sağ tık menüsünde <b>Darter ile yapıştır</b></li>
         <li>İlerleme, hız, kalan süre ve İptal düğmesi olan kopyalama penceresi</li>
         <li>Kopyalanamayan dosyada sorar: tekrar dene, atla ya da iptal; gerekirse yönetici olarak devam eder</li>
-        <li><b>Yeni (0.6.4):</b> USB ile bağlı Android telefona ve telefondan kopyalar (MTP); 295 MB'lık testte Gezgin 58,1 sn, Darter 12,6 sn</li>
+        <li><b>Yeni (0.7.0):</b> klasör zamanlarını korur; <code>--mirror</code> hedefte fazla kalanları siler, <code>--resume</code> yarım kalan büyük dosyaya kaldığı yerden devam eder, <code>--acl</code> izinleri de kopyalar</li>
+        <li>USB ile bağlı Android telefona ve telefondan kopyalar (MTP); 295 MB'lık testte Gezgin 58,1 sn, Darter 12,6 sn</li>
         <li>Büyük dosyalar için kendi kopyalama motoru, isteğe bağlı xxh3 doğrulama</li>
         <li>Gerçek bir oyun klasöründe (Cyberpunk, 76 GB, yaklaşık 5.100 dosya), bir arkadaşımın bilgisayarında: Gezgin yaklaşık 150 sn, Darter 0.6.4 yaklaşık 132 sn</li>
         <li>Yönetici izni istemeyen kurulum, Türkçe veya İngilizce menü</li>
@@ -340,7 +341,8 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
         <li><b>Paste with Darter</b> in the right-click menu</li>
         <li>Copy window with progress, speed, time remaining and Cancel</li>
         <li>Asks when a file can't be copied: try again, skip or cancel; can continue as administrator</li>
-        <li><b>New in 0.6.4:</b> copies to and from an Android phone over USB (MTP); in a 295 MB test, Explorer took 58.1 s and Darter 12.6 s</li>
+        <li><b>New in 0.7.0:</b> keeps folder times; <code>--mirror</code> deletes extra files in the destination, <code>--resume</code> continues a half-copied large file where it stopped, <code>--acl</code> copies permissions too</li>
+        <li>Copies to and from an Android phone over USB (MTP); in a 295 MB test, Explorer took 58.1 s and Darter 12.6 s</li>
         <li>Its own engine for large files, optional xxh3 verification</li>
         <li>On a real game folder (Cyberpunk, 76 GB, about 5,100 files) on a friend's PC: Explorer about 150 s, Darter 0.6.4 about 132 s</li>
         <li>Installer needs no admin rights; menu in English or Turkish</li>
@@ -352,12 +354,12 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     </div>
     <div>
       <div class="bench" data-r="right" style="--d:.15s">
-        <span class="big"><span class="tr">%<span class="num" data-to="14">14</span> daha hızlı</span><span class="en"><span class="num" data-to="14">14</span>% faster</span></span>
-        <p style="margin-top:12px"><span class="tr">100.000 küçük dosyada (4 KB, toplam 409,6 MB) robocopy /MT:8'e göre, 3 çalıştırmanın medyanı.</span><span class="en">than robocopy /MT:8 on 100,000 small files (4 KB, 409.6 MB in total), median of 3 runs.</span></p>
+        <span class="big"><span class="tr"><span class="num" data-to="1.7" data-dec="1" data-loc="tr">1,7</span>× daha hızlı</span><span class="en"><span class="num" data-to="1.7" data-dec="1" data-loc="en">1.7</span>× faster</span></span>
+        <p style="margin-top:12px"><span class="tr">100.000 küçük dosyada (4 KB, toplam 409,6 MB) FastCopy'ye göre, 9 sıralı turun medyanı. robocopy /MT:8'den de %9 hızlı.</span><span class="en">than FastCopy on 100,000 small files (4 KB, 409.6 MB in total), median of 9 alternating rounds. Also 9% faster than robocopy /MT:8.</span></p>
         <h3><span class="tr">Süre, saniye (az olan iyi)</span><span class="en">Time in seconds (lower is better)</span></h3>
-        <div class="row"><span>Darter 0.5.0</span><div class="bar"><i style="width:86.6%"></i></div><span><span class="tr"><span class="num" data-to="36.11" data-dec="2" data-loc="tr">36,11</span></span><span class="en"><span class="num" data-to="36.11" data-dec="2" data-loc="en">36.11</span></span></span></div>
-        <div class="row dim"><span>robocopy /MT:8</span><div class="bar"><i style="width:100%"></i></div><span><span class="tr"><span class="num" data-to="41.70" data-dec="2" data-loc="tr">41,70</span></span><span class="en"><span class="num" data-to="41.70" data-dec="2" data-loc="en">41.70</span></span></span></div>
-        <p class="note"><span class="tr">i5-12450H, NVMe SSD, Windows 11, sıcak önbellek. Sonuçlar donanıma ve antivirüs ayarlarına göre değişir; repodaki betiklerle kendi makinende ölçebilirsin.</span><span class="en">i5-12450H, NVMe SSD, Windows 11, warm cache. Results depend on hardware and antivirus settings; the scripts in the repo measure it on your own machine.</span></p>
+        <div class="row"><span>Darter 0.7.0</span><div class="bar"><i style="width:59.8%"></i></div><span><span class="tr"><span class="num" data-to="24.74" data-dec="2" data-loc="tr">24,74</span></span><span class="en"><span class="num" data-to="24.74" data-dec="2" data-loc="en">24.74</span></span></span></div>
+        <div class="row dim"><span>FastCopy</span><div class="bar"><i style="width:100%"></i></div><span><span class="tr"><span class="num" data-to="41.38" data-dec="2" data-loc="tr">41,38</span></span><span class="en"><span class="num" data-to="41.38" data-dec="2" data-loc="en">41.38</span></span></span></div>
+        <p class="note"><span class="tr">i5-12450H, iki NVMe SSD, Windows 11, antivirüs açık. Sonuçlar donanıma ve antivirüs ayarlarına göre değişir; repodaki betiklerle kendi makinende ölçebilirsin.</span><span class="en">i5-12450H, two NVMe SSDs, Windows 11, antivirus on. Results depend on hardware and antivirus settings; the scripts in the repo measure it on your own machine.</span></p>
         <p class="note"><a href="#hiz"><b><span class="tr">Tüm araçlarla karşılaştırma ↓</span><span class="en">Compared with every tool ↓</span></b></a></p>
         <pre class="term"><span class="ps">&gt;</span> <span class="t">darter D:\Photos E:\Photos --update --verify</span><span class="caret" aria-hidden="true"></span></pre>
       </div>
@@ -374,13 +376,12 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     <div class="charts">
       <div class="chart" data-r>
         <h3><span class="tr">100.000 küçük dosya</span><span class="en">100,000 small files</span></h3>
-        <p class="sub"><span class="tr">4 KB, toplam 409,6 MB · saniye</span><span class="en">4 KB each, 409.6 MB in total · seconds</span></p>
-        <div class="row hi"><span>Darter 0.5.0</span><div class="bar"><i style="width:7.0%"></i></div><span><span class="tr"><span class="num" data-to="36.11" data-dec="2" data-loc="tr">36,11</span></span><span class="en"><span class="num" data-to="36.11" data-dec="2" data-loc="en">36.11</span></span></span></div>
-        <div class="row dim"><span>robocopy /MT:8</span><div class="bar"><i style="width:8.1%"></i></div><span><span class="tr"><span class="num" data-to="41.7" data-dec="2" data-loc="tr">41,70</span></span><span class="en"><span class="num" data-to="41.7" data-dec="2" data-loc="en">41.70</span></span></span></div>
-        <div class="row dim"><span>FastCopy*</span><div class="bar"><i style="width:55.5%"></i></div><span><span class="tr"><span class="num" data-to="287.1" data-dec="1" data-loc="tr">287,1</span></span><span class="en"><span class="num" data-to="287.1" data-dec="1" data-loc="en">287.1</span></span></span></div>
-        <div class="row dim"><span>TeraCopy*</span><div class="bar"><i style="width:72.0%"></i></div><span><span class="tr"><span class="num" data-to="372.9" data-dec="1" data-loc="tr">372,9</span></span><span class="en"><span class="num" data-to="372.9" data-dec="1" data-loc="en">372.9</span></span></span></div>
-        <div class="row dim"><span><span class="tr">Gezgin</span><span class="en">Explorer</span>*</span><div class="bar"><i style="width:100.0%"></i></div><span><span class="tr"><span class="num" data-to="517.6" data-dec="1" data-loc="tr">517,6</span></span><span class="en"><span class="num" data-to="517.6" data-dec="1" data-loc="en">517.6</span></span></span></div>
-        <p class="note"><span class="tr">i5-12450H, NVMe SSD, Windows 11, sıcak önbellek. Darter ve robocopy 3 çalıştırmanın medyanı. * Tek ölçüm, varsayılan ayarlar; kesin karşılaştırma sayılmamalı.</span><span class="en">i5-12450H, NVMe SSD, Windows 11, warm cache. Darter and robocopy: median of 3 runs. * One run with default settings; don't read it as a final comparison.</span></p>
+        <p class="sub"><span class="tr">4 KB, toplam 409,6 MB · aynı disk · saniye</span><span class="en">4 KB each, 409.6 MB in total · same disk · seconds</span></p>
+        <div class="row dim"><span>robocopy /MT:32</span><div class="bar"><i style="width:55.9%"></i></div><span><span class="tr"><span class="num" data-to="23.15" data-dec="2" data-loc="tr">23,15</span></span><span class="en"><span class="num" data-to="23.15" data-dec="2" data-loc="en">23.15</span></span></span></div>
+        <div class="row hi"><span>Darter 0.7.0</span><div class="bar"><i style="width:59.8%"></i></div><span><span class="tr"><span class="num" data-to="24.74" data-dec="2" data-loc="tr">24,74</span></span><span class="en"><span class="num" data-to="24.74" data-dec="2" data-loc="en">24.74</span></span></span></div>
+        <div class="row dim"><span>robocopy /MT:8</span><div class="bar"><i style="width:65.6%"></i></div><span><span class="tr"><span class="num" data-to="27.13" data-dec="2" data-loc="tr">27,13</span></span><span class="en"><span class="num" data-to="27.13" data-dec="2" data-loc="en">27.13</span></span></span></div>
+        <div class="row dim"><span>FastCopy</span><div class="bar"><i style="width:100%"></i></div><span><span class="tr"><span class="num" data-to="41.38" data-dec="2" data-loc="tr">41,38</span></span><span class="en"><span class="num" data-to="41.38" data-dec="2" data-loc="en">41.38</span></span></span></div>
+        <p class="note"><span class="tr">i5-12450H, iki NVMe SSD, Windows 11, antivirüs açık. 9 tur, araçlar sırayla, her turun sonucu doğrulandı; değerler medyan. robocopy /MT:32 şimdilik %6 önde. Büyük dosyalarda (3 × 1 GB) net bir kazanan yok. TeraCopy ve Gezgin bu turda ölçülmedi; eski tek ölçümde 372,9 sn ve 517,6 sn sürmüşlerdi.</span><span class="en">i5-12450H, two NVMe SSDs, Windows 11, antivirus on. 9 rounds, tools alternating, every result checked; values are medians. robocopy /MT:32 is 6% ahead for now. Large files (3 × 1 GB) have no clear winner. TeraCopy and Explorer were not in this run; in an earlier single run they took 372.9 s and 517.6 s.</span></p>
       </div>
       <div class="chart" data-r="right" style="--d:.12s">
         <h3><span class="tr">Darter ve Gezgin</span><span class="en">Darter and Explorer</span></h3>
