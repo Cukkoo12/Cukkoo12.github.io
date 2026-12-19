@@ -8,11 +8,19 @@
 <meta name="description" content="Darter, OpenRecover, Seekr, Deckpress, ctxproof, FocusDim ve Minecraft modları: ücretsiz, açık kaynak araçlar. Free, open-source tools by Cukkoo.">
 <meta name="theme-color" content="#101418">
 <link rel="icon" href="img/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://cukkoo12.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cukkoo12.github.io/">
+<meta property="og:title" content="Cukkoo araçları · Cukkoo tools">
+<meta property="og:description" content="Darter, OpenRecover, Seekr, Deckpress, ctxproof, FocusDim ve Minecraft modları: ücretsiz, açık kaynak araçlar. Free, open-source tools by Cukkoo.">
+<meta property="og:image" content="https://cukkoo12.github.io/img/favicon.png">
+<meta name="twitter:card" content="summary">
 <script>document.documentElement.classList.add('js')</script>
 <style>
+@font-face{font-family:Manrope;font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Manrope;font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--alt:light-dark(#f1f3f6,#161b20);--ink:light-dark(#101418,#eef1f4);--soft:light-dark(#4a5560,#a7b1bb);--line:light-dark(#d9dee4,#2a323a);--yel:#ffd84a;--btn:light-dark(#101418,#eef1f4);--btnInk:light-dark(#ffffff,#101418);--ease:cubic-bezier(.16,1,.3,1);--spring:cubic-bezier(.34,1.56,.64,1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -257,7 +265,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><img src="img/favicon.png" width="24" height="24" alt="">Cukkoo</a>
+    <a class="brand" href="#top"><img src="img/favicon-48.webp" width="24" height="24" alt="">Cukkoo</a>
     <div class="links">
       <span class="ind" aria-hidden="true"></span>
       <a href="#darter" data-c="#3b4fc4">Darter</a><a href="#openrecover" data-c="#c2410c">OpenRecover</a><a href="#seekr" data-c="#0f6f9e">Seekr</a><a href="#deckpress" data-c="#8a8a90">Deckpress</a><a href="#ctxproof" data-c="#15803d">ctxproof</a><a href="#focusdim" data-c="#6d28d9">FocusDim</a><a href="#modlar" data-c="#4d7c0f"><span class="tr">Modlar</span><span class="en">Mods</span></a>
@@ -271,6 +279,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 </nav>
 
 <div class="page">
+<main>
 <header class="band hero" id="top">
   <div class="glow" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="wrap">
@@ -288,13 +297,13 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
       </div>
     </div>
     <div class="tiles">
-      <a class="tile" href="#darter" style="--c:#3b4fc4;--i:0;--r:-6deg"><span class="go" aria-hidden="true">↓</span><img src="img/darter.png" alt="" width="96" height="96"><span><b>Darter</b><small class="tr">Hızlı kopyalama</small><small class="en">Fast file copy</small></span></a>
-      <a class="tile" href="#openrecover" style="--c:#c2410c;--i:1;--r:5deg"><span class="go" aria-hidden="true">↓</span><img src="img/openrecover.png" alt="" width="96" height="96"><span><b>OpenRecover</b><small class="tr">Dosya kurtarma</small><small class="en">File recovery</small></span></a>
-      <a class="tile" href="#seekr" style="--c:#0f6f9e;--i:2;--r:4deg"><span class="go" aria-hidden="true">↓</span><img src="img/seekr.png" alt="" width="96" height="96"><span><b>Seekr</b><small class="tr">Dosya içinde arama</small><small class="en">Search in files</small></span></a>
-      <a class="tile" href="#deckpress" style="--c:#2b2b2e;--i:3;--r:-5deg"><span class="go" aria-hidden="true">↓</span><img src="img/deckpress.png" alt="" width="96" height="96"><span><b>Deckpress</b><small class="tr">Kart tasarımı</small><small class="en">Card design</small></span></a>
+      <a class="tile" href="#darter" style="--c:#3b4fc4;--i:0;--r:-6deg"><span class="go" aria-hidden="true">↓</span><img src="img/darter.webp" alt="" width="96" height="96"><span><b>Darter</b><small class="tr">Hızlı kopyalama</small><small class="en">Fast file copy</small></span></a>
+      <a class="tile" href="#openrecover" style="--c:#c2410c;--i:1;--r:5deg"><span class="go" aria-hidden="true">↓</span><img src="img/openrecover.webp" alt="" width="96" height="96"><span><b>OpenRecover</b><small class="tr">Dosya kurtarma</small><small class="en">File recovery</small></span></a>
+      <a class="tile" href="#seekr" style="--c:#0f6f9e;--i:2;--r:4deg"><span class="go" aria-hidden="true">↓</span><img src="img/seekr.webp" alt="" width="96" height="96"><span><b>Seekr</b><small class="tr">Dosya içinde arama</small><small class="en">Search in files</small></span></a>
+      <a class="tile" href="#deckpress" style="--c:#2b2b2e;--i:3;--r:-5deg"><span class="go" aria-hidden="true">↓</span><img src="img/deckpress.webp" alt="" width="96" height="96"><span><b>Deckpress</b><small class="tr">Kart tasarımı</small><small class="en">Card design</small></span></a>
       <a class="tile" href="#ctxproof" style="--c:#15803d;--i:4;--r:3deg"><span class="go" aria-hidden="true">↓</span><img src="img/ctxproof.svg" alt="" width="96" height="96"><span><b>ctxproof</b><small class="tr">Yapay zekâ ajanı denetimi</small><small class="en">Checks for AI coding agents</small></span></a>
       <a class="tile" href="#focusdim" style="--c:#6d28d9;--i:5;--r:-4deg"><span class="go" aria-hidden="true">↓</span><img src="img/focusdim.svg" alt="" width="96" height="96"><span><b>FocusDim</b><small class="tr">Odak karartma</small><small class="en">Focus dimming</small></span></a>
-      <a class="tile wide mc" href="#modlar" style="--c:#4d7c0f;--i:6;--r:3deg"><span class="go" aria-hidden="true">↓</span><img src="img/soundculling.png" alt="" width="96" height="96"><span><b><span class="tr">Minecraft modları</span><span class="en">Minecraft mods</span></b><small class="tr">Sound Culling ve diğerleri</small><small class="en">Sound Culling and more</small></span></a>
+      <a class="tile wide mc" href="#modlar" style="--c:#4d7c0f;--i:6;--r:3deg"><span class="go" aria-hidden="true">↓</span><img src="img/soundculling-icon.webp" alt="" width="96" height="96"><span><b><span class="tr">Minecraft modları</span><span class="en">Minecraft mods</span></b><small class="tr">Sound Culling ve diğerleri</small><small class="en">Sound Culling and more</small></span></a>
     </div>
   </div>
 </header>
@@ -328,7 +337,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="darter" style="--c:#3b4fc4">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img src="img/darter.png" alt="Darter logo" width="64" height="64"><div><h2>Darter</h2><div class="meta">v0.7.1 · Windows · Rust · MIT</div></div></div>
+      <div class="head"><img src="img/darter.webp" alt="Darter logo" width="64" height="64"><div><h2>Darter</h2><div class="meta">v0.7.1 · Windows · Rust · MIT</div></div></div>
       <p class="lead"><span class="tr">Windows için hızlı, paralel bir dosya kopyalama aracı. Binlerce küçük dosyalı klasörlerde hızlı olmak için yapıldı.</span><span class="en">A fast, parallel file copy tool for Windows, built to be fast on folders with thousands of small files.</span></p>
       <ul class="tr">
         <li>Sağ tık menüsünde <b>Darter ile yapıştır</b></li>
@@ -412,7 +421,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="openrecover" style="--c:#c2410c">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img src="img/openrecover.png" alt="OpenRecover logo" width="64" height="64"><div><h2>OpenRecover</h2><div class="meta">v0.2.1 · Windows, Linux · Rust · MIT</div></div></div>
+      <div class="head"><img src="img/openrecover.webp" alt="OpenRecover logo" width="64" height="64"><div><h2>OpenRecover</h2><div class="meta">v0.2.1 · Windows, Linux · Rust · MIT</div></div></div>
       <p class="lead"><span class="tr">SSD, HDD, USB bellek, SD kart ve disk imajları için ücretsiz veri kurtarma. Boyut ya da dosya sınırı yok, ücretli sürüm yok.</span><span class="en">Free data recovery for SSDs, HDDs, USB drives, SD cards and disk images. No size or file limits, no paid tier.</span></p>
       <ul class="tr">
         <li>NTFS, exFAT, FAT32 ve ext2/3/4 dosya sistemleri, klasör ağacıyla birlikte</li>
@@ -437,7 +446,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     </div>
     <div>
       <div class="shotwrap">
-        <img class="shot" data-tr="img/openrecover-tr.webp" data-en="img/openrecover-en.webp" src="img/openrecover-tr.webp" width="1200" height="781" alt="OpenRecover sonuç ekranı ve önizleme" data-alt-en="OpenRecover results screen with preview" data-alt-tr="OpenRecover sonuç ekranı ve önizleme" loading="lazy">
+        <img class="shot" data-tr="img/openrecover-tr.webp" data-en="img/openrecover-en.webp" data-srcset-tr="img/openrecover-tr-700.webp 700w, img/openrecover-tr.webp 1200w" data-srcset-en="img/openrecover-en-700.webp 700w, img/openrecover-en.webp 1200w" srcset="img/openrecover-tr-700.webp 700w, img/openrecover-tr.webp 1200w" sizes="(max-width: 900px) 92vw, 680px" src="img/openrecover-tr.webp" width="1200" height="781" alt="OpenRecover sonuç ekranı ve önizleme" data-alt-en="OpenRecover results screen with preview" data-alt-tr="OpenRecover sonuç ekranı ve önizleme" loading="lazy">
       </div>
       <p class="cap"><span class="tr">Bulunan dosyalar ve canlı önizleme</span><span class="en">Found files and live preview</span></p>
     </div>
@@ -447,7 +456,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="seekr" style="--c:#0f6f9e">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img src="img/seekr.png" alt="Seekr logo" width="64" height="64"><div><h2>Seekr</h2><div class="meta">v0.5.1 · Windows · Rust · MIT</div></div></div>
+      <div class="head"><img src="img/seekr.webp" alt="Seekr logo" width="64" height="64"><div><h2>Seekr</h2><div class="meta">v0.5.1 · Windows · Rust · MIT</div></div></div>
       <p class="lead"><span class="tr">Dosyalarının içinde arayan, tamamen yerel ve çevrimdışı çalışan masaüstü arama aracı. Türkçe belgeler için tasarlandı.</span><span class="en">A local, offline desktop app that searches inside your files. Built to work well on Turkish documents.</span></p>
       <ul class="tr">
         <li>Kelime araması ile anlam aramasını birleştirir</li>
@@ -470,7 +479,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     </div>
     <div>
       <div class="shotwrap">
-        <img class="shot" data-tr="img/seekr-tr.gif" data-en="img/seekr-en.gif" src="img/seekr-tr.gif" width="800" height="418" alt="Seekr çalışırken" data-alt-en="Seekr searching" data-alt-tr="Seekr çalışırken" loading="lazy">
+        <img class="shot" data-tr="img/seekr-tr.webp" data-en="img/seekr-en.webp" src="img/seekr-tr.webp" width="800" height="418" alt="Seekr çalışırken" data-alt-en="Seekr searching" data-alt-tr="Seekr çalışırken" loading="lazy">
       </div>
       <p class="cap"><span class="tr">Arama sonuçları: önce alıntı, sonra dosya</span><span class="en">Search results: passages first, files second</span></p>
     </div>
@@ -480,7 +489,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="deckpress" style="--c:#2b2b2e">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img src="img/deckpress.png" alt="Deckpress logo" width="64" height="64"><div><h2>Deckpress</h2><div class="meta">v1.0.0 · <span class="tr">Tarayıcı</span><span class="en">Browser</span> · React · MIT</div></div></div>
+      <div class="head"><img src="img/deckpress.webp" alt="Deckpress logo" width="64" height="64"><div><h2>Deckpress</h2><div class="meta">v1.0.0 · <span class="tr">Tarayıcı</span><span class="en">Browser</span> · React · MIT</div></div></div>
       <p class="lead"><span class="tr">Tabloyu baskıya hazır oyun kartlarına çevirir, doğrudan tarayıcıda. Kendi kart ve masa oyununu tasarlayanlar için.</span><span class="en">Turns a spreadsheet into print-ready playing cards, right in the browser. For people designing their own card and board games.</span></p>
       <ul class="tr">
         <li>CSV, Excel ya da yapıştırılan hücreler; her satır bir kart</li>
@@ -502,7 +511,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     </div>
     <div>
       <div class="shotwrap">
-        <img class="shot" data-tr="img/deckpress-tr.webp" data-en="img/deckpress-en.webp" src="img/deckpress-tr.webp" width="1200" height="750" alt="Deckpress tasarım ekranı" data-alt-en="Deckpress design view" data-alt-tr="Deckpress tasarım ekranı" loading="lazy">
+        <img class="shot" data-tr="img/deckpress-tr.webp" data-en="img/deckpress-en.webp" data-srcset-tr="img/deckpress-tr-700.webp 700w, img/deckpress-tr.webp 1200w" data-srcset-en="img/deckpress-en-700.webp 700w, img/deckpress-en.webp 1200w" srcset="img/deckpress-tr-700.webp 700w, img/deckpress-tr.webp 1200w" sizes="(max-width: 900px) 92vw, 680px" src="img/deckpress-tr.webp" width="1200" height="750" alt="Deckpress tasarım ekranı" data-alt-en="Deckpress design view" data-alt-tr="Deckpress tasarım ekranı" loading="lazy">
       </div>
       <p class="cap"><span class="tr">Tasarım ekranı: kart, katmanlar ve ayarlar</span><span class="en">Design view: the card, its layers and settings</span></p>
     </div>
@@ -576,7 +585,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     </div>
     <div>
       <div class="shotwrap">
-        <img class="shot" src="img/focusdim.webp" width="1200" height="675" alt="FocusDim çalışırken" data-alt-tr="FocusDim çalışırken" data-alt-en="FocusDim at work" loading="lazy">
+        <img class="shot" src="img/focusdim.webp" srcset="img/focusdim-700.webp 700w, img/focusdim.webp 1200w" sizes="(max-width: 900px) 92vw, 680px" width="1200" height="675" alt="FocusDim çalışırken" data-alt-tr="FocusDim çalışırken" data-alt-en="FocusDim at work" loading="lazy">
       </div>
       <p class="cap"><span class="tr">Kod editörü dışında her şey karartılmış; sağ altta FocusDim menüsü</span><span class="en">Everything but the code editor is dimmed; the FocusDim menu is at the bottom right</span></p>
     </div>
@@ -586,7 +595,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="modlar" style="--c:#4d7c0f">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img class="pix" src="img/soundculling.png" alt="Sound Culling" width="64" height="64"><div><h2><span class="tr">Minecraft modları</span><span class="en">Minecraft mods</span></h2><div class="meta">Sound Culling 2.1.0 · Fabric, Forge, NeoForge · Java · MIT</div></div></div>
+      <div class="head"><img class="pix" src="img/soundculling-icon.webp" alt="Sound Culling" width="64" height="64"><div><h2><span class="tr">Minecraft modları</span><span class="en">Minecraft mods</span></h2><div class="meta">Sound Culling 2.1.0 · Fabric, Forge, NeoForge · Java · MIT</div></div></div>
       <p class="lead"><span class="tr">En çok kullanılanı Sound Culling: büyük çiftliklerde ve fabrikalarda sesleri toparlayan, yalnızca oyuncu tarafında çalışan bir mod.</span><span class="en">The most used one is Sound Culling: a client-side mod that tames the noise of big farms and factories.</span></p>
       <div class="dl"><span class="big"><span class="tr"><span class="num" data-to="380000" data-loc="tr">380.000</span>+</span><span class="en"><span class="num" data-to="380000" data-loc="en">380,000</span>+</span></span><small><span class="tr">indirme, Modrinth ve CurseForge toplamı (Aralık 2026)</span><span class="en">downloads on Modrinth and CurseForge combined (December 2026)</span></small></div>
       <ul class="tr">
@@ -611,7 +620,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     </div>
     <div>
       <div class="shotwrap">
-        <img class="shot" src="img/soundculling.webp" width="1200" height="644" alt="Sound Culling ayar ekranı" data-alt-tr="Sound Culling ayar ekranı" data-alt-en="Sound Culling settings screen" loading="lazy">
+        <img class="shot" src="img/soundculling.webp" srcset="img/soundculling-700.webp 700w, img/soundculling.webp 1200w" sizes="(max-width: 900px) 92vw, 680px" width="1200" height="644" alt="Sound Culling ayar ekranı" data-alt-tr="Sound Culling ayar ekranı" data-alt-en="Sound Culling settings screen" loading="lazy">
       </div>
       <p class="cap"><span class="tr">Oyun içi ayar ekranı</span><span class="en">The in-game settings screen</span></p>
     </div>
@@ -619,8 +628,8 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
       <h3 data-r><span class="tr">En çok indirilen diğer modlarım</span><span class="en">My other most downloaded mods</span></h3>
       <div class="cards">
         <article class="card" data-r style="--d:.05s"><img src="img/free-camera.webp" width="720" height="372" alt="" loading="lazy"><div><h4>Free Camera</h4><div class="tag"><span class="tr">51.000+ indirme · Fabric, Forge, NeoForge</span><span class="en">51,000+ downloads · Fabric, Forge, NeoForge</span></div><p><span class="tr">Sinematik kamera modu: Serbest, Yörünge, Tripod ve Takip modları, kayıt, rota, yatırma ve yakınlaştırma. Oyuncuyu hiç oynatmaz.</span><span class="en">A cinematic camera mod: Free, Orbit, Tripod and Follow modes, recording, paths, roll and zoom. The real player never moves.</span></p><div class="lk"><a href="https://modrinth.com/mod/free-camera">Modrinth</a><a href="https://github.com/Cukkoo12/free-camera">GitHub</a></div></div></article>
-        <article class="card" data-r style="--d:.15s"><img src="img/auto-replant-tree.webp" width="1280" height="720" alt="" loading="lazy"><div><h4>Auto Replant Tree</h4><div class="tag"><span class="tr">12.000+ indirme · Fabric, Forge, NeoForge</span><span class="en">12,000+ downloads · Fabric, Forge, NeoForge</span></div><p><span class="tr">Kütük kırınca fidanı kendisi diker. Tüm ağaç türleri, 2x2 ağaçlar ve Nether mantarları; yalnızca sunucuya kurulur.</span><span class="en">Replants the sapling when you break a log. Every tree type, 2x2 trees and Nether fungi; it only needs to be on the server.</span></p><div class="lk"><a href="https://modrinth.com/mod/auto-replant-tree">Modrinth</a><a href="https://github.com/Cukkoo12/auto-replant-tree">GitHub</a></div></div></article>
-        <article class="card" data-r style="--d:.25s"><img src="img/leaf-decay-instant.webp" width="1280" height="720" alt="" loading="lazy"><div><h4>Leaf Decay Instant</h4><div class="tag"><span class="tr">12.000+ indirme · Fabric, Forge, NeoForge</span><span class="en">12,000+ downloads · Fabric, Forge, NeoForge</span></div><p><span class="tr">Ağacı kesince yapraklar anında dökülür, havada yaprak yığını kalmaz. Zincirleme dökülme ve 20'den fazla ayar.</span><span class="en">Leaves fall the moment a tree is cut, so no leaf blobs float in the sky. Chain decay and 20+ settings.</span></p><div class="lk"><a href="https://modrinth.com/mod/leaf-decay-instant">Modrinth</a><a href="https://github.com/Cukkoo12/leaf-decay-instant">GitHub</a></div></div></article>
+        <article class="card" data-r style="--d:.15s"><img src="img/auto-replant-tree.webp" srcset="img/auto-replant-tree-640.webp 640w, img/auto-replant-tree.webp 1280w" sizes="(max-width: 900px) 92vw, 400px" width="1280" height="720" alt="" loading="lazy"><div><h4>Auto Replant Tree</h4><div class="tag"><span class="tr">12.000+ indirme · Fabric, Forge, NeoForge</span><span class="en">12,000+ downloads · Fabric, Forge, NeoForge</span></div><p><span class="tr">Kütük kırınca fidanı kendisi diker. Tüm ağaç türleri, 2x2 ağaçlar ve Nether mantarları; yalnızca sunucuya kurulur.</span><span class="en">Replants the sapling when you break a log. Every tree type, 2x2 trees and Nether fungi; it only needs to be on the server.</span></p><div class="lk"><a href="https://modrinth.com/mod/auto-replant-tree">Modrinth</a><a href="https://github.com/Cukkoo12/auto-replant-tree">GitHub</a></div></div></article>
+        <article class="card" data-r style="--d:.25s"><img src="img/leaf-decay-instant.webp" srcset="img/leaf-decay-instant-640.webp 640w, img/leaf-decay-instant.webp 1280w" sizes="(max-width: 900px) 92vw, 400px" width="1280" height="720" alt="" loading="lazy"><div><h4>Leaf Decay Instant</h4><div class="tag"><span class="tr">12.000+ indirme · Fabric, Forge, NeoForge</span><span class="en">12,000+ downloads · Fabric, Forge, NeoForge</span></div><p><span class="tr">Ağacı kesince yapraklar anında dökülür, havada yaprak yığını kalmaz. Zincirleme dökülme ve 20'den fazla ayar.</span><span class="en">Leaves fall the moment a tree is cut, so no leaf blobs float in the sky. Chain decay and 20+ settings.</span></p><div class="lk"><a href="https://modrinth.com/mod/leaf-decay-instant">Modrinth</a><a href="https://github.com/Cukkoo12/leaf-decay-instant">GitHub</a></div></div></article>
       </div>
       <p class="also" data-r><span class="tr">Ayrıca PingDisplay, Undo Craft, Whip, Sheep Sculptor, Woven ve daha fazlası. Hepsi <a href="https://modrinth.com/user/Cukkoo">Modrinth</a> ve <a href="https://www.curseforge.com/members/cukkoo/projects">CurseForge</a> sayfamda. İndirme sayıları iki sitenin toplamı (Aralık 2026).</span><span class="en">Also PingDisplay, Undo Craft, Whip, Sheep Sculptor, Woven and more. All of them are on my <a href="https://modrinth.com/user/Cukkoo">Modrinth</a> and <a href="https://www.curseforge.com/members/cukkoo/projects">CurseForge</a> pages. Download counts are both sites combined (December 2026).</span></p>
     </div>
@@ -632,16 +641,17 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     <h2><span class="tr">Hepsi ücretsiz. Birini dene.</span><span class="en">All free. Try one.</span></h2>
     <p><span class="tr">Her aracın kodu GitHub'da; hata bulursan ya da bir fikrin varsa oradan yazabilirsin.</span><span class="en">Every tool's code is on GitHub; if you find a bug or have an idea, you can write there.</span></p>
     <div class="dock">
-      <a href="#darter"><img src="img/darter.png" alt="" width="76" height="76">Darter</a>
-      <a href="#openrecover"><img src="img/openrecover.png" alt="" width="76" height="76">OpenRecover</a>
-      <a href="#seekr"><img src="img/seekr.png" alt="" width="76" height="76">Seekr</a>
-      <a href="#deckpress"><img src="img/deckpress.png" alt="" width="76" height="76">Deckpress</a>
+      <a href="#darter"><img src="img/darter.webp" alt="" width="76" height="76">Darter</a>
+      <a href="#openrecover"><img src="img/openrecover.webp" alt="" width="76" height="76">OpenRecover</a>
+      <a href="#seekr"><img src="img/seekr.webp" alt="" width="76" height="76">Seekr</a>
+      <a href="#deckpress"><img src="img/deckpress.webp" alt="" width="76" height="76">Deckpress</a>
       <a href="#ctxproof"><img src="img/ctxproof.svg" alt="" width="76" height="76">ctxproof</a>
       <a href="#focusdim"><img src="img/focusdim.svg" alt="" width="76" height="76">FocusDim</a>
-      <a href="#modlar"><img class="pix" src="img/soundculling.png" alt="" width="76" height="76"><span class="tr">Modlar</span><span class="en">Mods</span></a>
+      <a href="#modlar"><img class="pix" src="img/soundculling-icon.webp" alt="" width="76" height="76"><span class="tr">Modlar</span><span class="en">Mods</span></a>
     </div>
   </div>
 </section>
+</main>
 
 <footer class="band">
   <div class="wrap">
@@ -665,6 +675,8 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     document.title = l === 'tr' ? 'Cukkoo araçları' : 'Cukkoo tools';
     document.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', b.dataset.set === l));
     document.querySelectorAll('img[data-tr]').forEach(i => {
+      const ss = i.getAttribute('data-srcset-' + l);
+      if (ss) i.srcset = ss;
       i.src = i.dataset[l];
       i.alt = i.getAttribute('data-alt-' + l) || i.alt;
     });
