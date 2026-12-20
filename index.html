@@ -421,9 +421,11 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="openrecover" style="--c:#c2410c">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img src="img/openrecover.webp" alt="OpenRecover logo" width="64" height="64"><div><h2>OpenRecover</h2><div class="meta">v0.2.1 · Windows, Linux · Rust · MIT</div></div></div>
+      <div class="head"><img src="img/openrecover.webp" alt="OpenRecover logo" width="64" height="64"><div><h2>OpenRecover</h2><div class="meta">v0.3.0 · Windows, Linux · Rust · MIT</div></div></div>
       <p class="lead"><span class="tr">SSD, HDD, USB bellek, SD kart ve disk imajları için ücretsiz veri kurtarma. Boyut ya da dosya sınırı yok, ücretli sürüm yok.</span><span class="en">Free data recovery for SSDs, HDDs, USB drives, SD cards and disk images. No size or file limits, no paid tier.</span></p>
       <ul class="tr">
+        <li><b>Yeni (0.3.0):</b> hızlı biçimlendirilmiş NTFS disklerden eski dosyaları adları ve klasörleriyle geri getirir; VHD, VHDX ve E01 disk imajlarını açar; SSD'de derin tarama daha hızlı</li>
+        <li><b>0.2.2 ile gelenler:</b> taranan diske hiçbir şey yazılmaz (devam kaydı ve günlükler başka diske gider), TRIM uyarısı, kalan süre tahmini ve düşük güç modu</li>
         <li>NTFS, exFAT, FAT32 ve ext2/3/4 dosya sistemleri, klasör ağacıyla birlikte</li>
         <li>Derin tarama: dosya imzalarından fotoğraf, video, ses ve belge kurtarma</li>
         <li>Kurtarmadan önce canlı önizleme</li>
@@ -431,6 +433,8 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
         <li>İlk gerçek denemede kendi SSD'mden 268.000'den fazla silinmiş dosya (yaklaşık 40 GB) kurtardı</li>
       </ul>
       <ul class="en">
+        <li><b>New in 0.3.0:</b> brings back old files from quick-formatted NTFS drives, with names and folders; opens VHD, VHDX and E01 disk images; faster deep scans on SSDs</li>
+        <li><b>Added in 0.2.2:</b> nothing is written to the scanned drive (resume files and logs go elsewhere), a TRIM warning, a time-left estimate and a low-power mode</li>
         <li>NTFS, exFAT, FAT32 and ext2/3/4, with the folder tree rebuilt</li>
         <li>Deep scan: recovers photos, video, audio and documents from file signatures</li>
         <li>Live preview before you recover</li>
