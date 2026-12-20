@@ -351,7 +351,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
       <a class="tile lg" href="#openrecover" style="--c:#c2410c;--i:1"><span class="ver">v0.3.0</span><img class="ic" src="img/openrecover.webp" alt="" width="96" height="96"><span class="tt"><b>OpenRecover</b><small class="tr">SSD, HDD, USB ve SD kart için ücretsiz veri kurtarma</small><small class="en">Free data recovery for SSDs, HDDs, USB drives and SD cards</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile" href="#seekr" style="--c:#0f6f9e;--i:2"><span class="ver">v0.5.1</span><img class="ic" src="img/seekr.webp" alt="" width="96" height="96"><span class="tt"><b>Seekr</b><small class="tr">Dosya içinde arama</small><small class="en">Search in files</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile" href="#deckpress" style="--c:#2b2b2e;--i:3"><span class="ver">v1.0.0</span><img class="ic" src="img/deckpress.webp" alt="" width="96" height="96"><span class="tt"><b>Deckpress</b><small class="tr">Kart tasarımı</small><small class="en">Card design</small></span><span class="go" aria-hidden="true">↓</span></a>
-      <a class="tile" href="#ctxproof" style="--c:#15803d;--i:4"><span class="ver">v0.4.2</span><img class="ic" src="img/ctxproof.svg" alt="" width="96" height="96"><span class="tt"><b>ctxproof</b><small class="tr">Yapay zekâ ajanı denetimi</small><small class="en">Checks for AI coding agents</small></span><span class="go" aria-hidden="true">↓</span></a>
+      <a class="tile" href="#ctxproof" style="--c:#15803d;--i:4"><span class="ver">v0.5.0</span><img class="ic" src="img/ctxproof.svg" alt="" width="96" height="96"><span class="tt"><b>ctxproof</b><small class="tr">Yapay zekâ ajanı denetimi</small><small class="en">Checks for AI coding agents</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile" href="#focusdim" style="--c:#6d28d9;--i:5"><span class="ver">v0.2.0</span><img class="ic" src="img/focusdim.svg" alt="" width="96" height="96"><span class="tt"><b>FocusDim</b><small class="tr">Odak karartma</small><small class="en">Focus dimming</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile wide mc" href="#modlar" style="--c:#4d7c0f;--i:6"><img class="ic" src="img/soundculling-icon.webp" alt="" width="96" height="96"><span class="tt"><b><span class="tr">Minecraft modları</span><span class="en">Minecraft mods</span></b><small class="tr">Sound Culling ve diğerleri, Modrinth ve CurseForge'da</small><small class="en">Sound Culling and more, on Modrinth and CurseForge</small></span><span class="go" aria-hidden="true">↓</span></a>
     </div>
@@ -575,21 +575,23 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="ctxproof" style="--c:#15803d">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img src="img/ctxproof.svg" alt="ctxproof" width="64" height="64"><div><h2>ctxproof</h2><div class="meta"><span class="v">v0.4.2</span><span>Windows, macOS, Linux</span><span>Rust</span><span>MIT</span></div></div></div>
+      <div class="head"><img src="img/ctxproof.svg" alt="ctxproof" width="64" height="64"><div><h2>ctxproof</h2><div class="meta"><span class="v">v0.5.0</span><span>Windows, macOS, Linux</span><span>Rust</span><span>MIT</span></div></div></div>
       <p class="lead"><span class="tr">Yapay zekâ kod ajanları (Claude Code, Codex, Cursor, Gemini CLI) için denetim aracı. Eskimiş belgeleri, uydurulmuş dosya yollarını ve bayatlamış "testler geçti" iddialarını yakalar.</span><span class="en">A checking tool for AI coding agents (Claude Code, Codex, Cursor, Gemini CLI). It catches rotting docs, made-up file paths and stale "all tests passed" claims.</span></p>
       <ul class="tr">
         <li><code>AGENTS.md</code>, <code>CLAUDE.md</code>, README gibi belgelerde silinmiş dosyaları, kaymış <code>#L</code> satır bağlantılarını ve artık olmayan komutları bulur; kayan bağlantıları kendisi düzeltir</li>
         <li>Ajanın cevabındaki dosya yollarını, sembolleri ve test iddialarını repoya karşı kontrol eder</li>
-        <li>Testleri blake3 makbuzuyla kaydeder; sonra bir dosya değişirse makbuz bayat sayılır</li>
-        <li>Diff'te yalnız değişen satırlara bakar: unutulmuş debug satırları, anahtar ve şifre kalıpları</li>
+        <li>Testleri blake3 makbuzuyla kaydeder; sonra bir dosya değişirse makbuz bayat sayılır. Komutlara zaman aşımı ve çıktı sınırı konabilir</li>
+        <li>Tek komutla git pre-commit kancası kurar; Claude Code için hazır Stop kancası verir</li>
+        <li>Diff'te yalnız değişen satırlara bakar: unutulmuş debug satırları, anahtar ve şifre kalıpları; biçimi rustfmt, ruff, gofmt, clang-format ve prettier ile denetler</li>
         <li>Dosyanın tamamı yerine tek bir fonksiyonu okutan sembol haritası (tree-sitter, 9 dil)</li>
         <li>7 araçlı MCP sunucusu, JSON ve SARIF çıktısıyla CI desteği</li>
       </ul>
       <ul class="en">
         <li>Finds deleted files, shifted <code>#L</code> line links and commands that no longer exist in <code>AGENTS.md</code>, <code>CLAUDE.md</code>, READMEs and more; fixes shifted links itself</li>
         <li>Checks the file paths, symbols and test claims in an agent's reply against the repo</li>
-        <li>Records test runs with a blake3 receipt; any later edit marks the receipt stale</li>
-        <li>Reviews only the edited lines of a diff: leftover debug calls, key and password patterns</li>
+        <li>Records test runs with a blake3 receipt; any later edit marks the receipt stale. Commands can get a timeout and an output cap</li>
+        <li>Installs a git pre-commit hook in one command and prints a ready Claude Code Stop hook</li>
+        <li>Reviews only the edited lines of a diff: leftover debug calls, key and password patterns, plus formatting via rustfmt, ruff, gofmt, clang-format and prettier</li>
         <li>A symbol map that lets an agent read one function instead of a whole file (tree-sitter, 9 languages)</li>
         <li>MCP server with 7 tools, plus JSON and SARIF output for CI</li>
       </ul>
