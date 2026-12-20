@@ -349,7 +349,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     <div class="bento" id="araclar">
       <a class="tile lg" href="#darter" style="--c:#3b4fc4;--i:0"><span class="ver">v0.7.1</span><img class="ic" src="img/darter.webp" alt="" width="96" height="96"><span class="tt"><b>Darter</b><small class="tr">Windows için hızlı, paralel dosya kopyalama</small><small class="en">Fast, parallel file copy for Windows</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile lg" href="#openrecover" style="--c:#c2410c;--i:1"><span class="ver">v0.3.0</span><img class="ic" src="img/openrecover.webp" alt="" width="96" height="96"><span class="tt"><b>OpenRecover</b><small class="tr">SSD, HDD, USB ve SD kart için ücretsiz veri kurtarma</small><small class="en">Free data recovery for SSDs, HDDs, USB drives and SD cards</small></span><span class="go" aria-hidden="true">↓</span></a>
-      <a class="tile" href="#seekr" style="--c:#0f6f9e;--i:2"><span class="ver">v0.5.1</span><img class="ic" src="img/seekr.webp" alt="" width="96" height="96"><span class="tt"><b>Seekr</b><small class="tr">Dosya içinde arama</small><small class="en">Search in files</small></span><span class="go" aria-hidden="true">↓</span></a>
+      <a class="tile" href="#seekr" style="--c:#0f6f9e;--i:2"><span class="ver">v0.6.0</span><img class="ic" src="img/seekr.webp" alt="" width="96" height="96"><span class="tt"><b>Seekr</b><small class="tr">Dosya içinde arama</small><small class="en">Search in files</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile" href="#deckpress" style="--c:#2b2b2e;--i:3"><span class="ver">v1.0.0</span><img class="ic" src="img/deckpress.webp" alt="" width="96" height="96"><span class="tt"><b>Deckpress</b><small class="tr">Kart tasarımı</small><small class="en">Card design</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile" href="#ctxproof" style="--c:#15803d;--i:4"><span class="ver">v0.5.1</span><img class="ic" src="img/ctxproof.svg" alt="" width="96" height="96"><span class="tt"><b>ctxproof</b><small class="tr">Yapay zekâ ajanı denetimi</small><small class="en">Checks for AI coding agents</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile" href="#focusdim" style="--c:#6d28d9;--i:5"><span class="ver">v0.2.0</span><img class="ic" src="img/focusdim.svg" alt="" width="96" height="96"><span class="tt"><b>FocusDim</b><small class="tr">Odak karartma</small><small class="en">Focus dimming</small></span><span class="go" aria-hidden="true">↓</span></a>
@@ -510,21 +510,23 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="seekr" style="--c:#0f6f9e">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img src="img/seekr.webp" alt="Seekr logo" width="64" height="64"><div><h2>Seekr</h2><div class="meta"><span class="v">v0.5.1</span><span>Windows</span><span>Rust</span><span>MIT</span></div></div></div>
+      <div class="head"><img src="img/seekr.webp" alt="Seekr logo" width="64" height="64"><div><h2>Seekr</h2><div class="meta"><span class="v">v0.6.0</span><span>Windows</span><span>Rust</span><span>MIT</span></div></div></div>
       <p class="lead"><span class="tr">Dosyalarının içinde arayan, tamamen yerel ve çevrimdışı çalışan masaüstü arama aracı. Türkçe belgeler için tasarlandı.</span><span class="en">A local, offline desktop app that searches inside your files. Built to work well on Turkish documents.</span></p>
       <ul class="tr">
         <li>Kelime araması ile anlam aramasını birleştirir</li>
-        <li>PDF, Word, metin dosyaları ve OCR ile resimler</li>
+        <li>PDF, Word, RTF, HTML ve metin dosyaları; resimler ve taranmış PDF'ler OCR ile okunur</li>
         <li>Türkçe'ye duyarlı: calisma, ÇALIŞMA ve çalışma aynı sonucu bulur</li>
+        <li>Klasörleri izler, değişen dosyaları kendiliğinden yeniden okur</li>
         <li>Yalnızca CPU, her şey tek bir SQLite dosyasında; verilerin bilgisayarından çıkmaz</li>
-        <li>Klavyeyle kullanılan sade arayüz, Türkçe ve İngilizce</li>
+        <li>Klavyeyle kullanılan sade arayüz, açık ve koyu tema, Türkçe ve İngilizce</li>
       </ul>
       <ul class="en">
         <li>Combines keyword search with semantic search</li>
-        <li>PDF, Word, text files, and images through OCR</li>
+        <li>PDF, Word, RTF, HTML and text files; images and scanned PDFs are read with OCR</li>
         <li>Turkish-aware: calisma, ÇALIŞMA and çalışma find the same results</li>
+        <li>Watches your folders and re-reads files when they change</li>
         <li>CPU only, everything in one SQLite file; your data never leaves your machine</li>
-        <li>Quiet, keyboard-friendly interface in English and Turkish</li>
+        <li>Quiet, keyboard-friendly interface with light and dark themes, in English and Turkish</li>
       </ul>
       <div class="btns">
         <a class="btn main" href="https://github.com/Cukkoo12/Seekr/releases/latest"><span class="tr">İndir</span><span class="en">Download</span></a>
@@ -533,7 +535,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     </div>
     <div>
       <div class="shotwrap">
-        <img class="shot" data-tr="img/seekr-tr.webp" data-en="img/seekr-en.webp" src="img/seekr-tr.webp" width="800" height="418" alt="Seekr çalışırken" data-alt-en="Seekr searching" data-alt-tr="Seekr çalışırken" loading="lazy">
+        <img class="shot" data-tr="img/seekr-tr.webp" data-en="img/seekr-en.webp" src="img/seekr-tr.webp" width="800" height="502" alt="Seekr çalışırken" data-alt-en="Seekr searching" data-alt-tr="Seekr çalışırken" loading="lazy">
       </div>
       <p class="cap"><span class="tr">Arama sonuçları: önce alıntı, sonra dosya</span><span class="en">Search results: passages first, files second</span></p>
     </div>
@@ -791,7 +793,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     ['#darter', 'img/darter.webp', 'Darter', 'Hızlı dosya kopyalama', 'Fast file copy', 'kopya copy robocopy windows hız speed'],
     ['#hiz', 'img/darter.webp', 'Hız karşılaştırması|Speed comparison', 'Darter, robocopy, FastCopy, Gezgin', 'Darter, robocopy, FastCopy, Explorer', 'benchmark test'],
     ['#openrecover', 'img/openrecover.webp', 'OpenRecover', 'Veri kurtarma, v0.3.0', 'Data recovery, v0.3.0', 'kurtar recover silinmiş deleted ntfs format ssd usb sd'],
-    ['#seekr', 'img/seekr.webp', 'Seekr', 'Dosyaların içinde arama', 'Search inside your files', 'ara search pdf word ocr'],
+    ['#seekr', 'img/seekr.webp', 'Seekr', 'Dosyaların içinde arama', 'Search inside your files', 'ara search pdf word rtf html ocr'],
     ['#deckpress', 'img/deckpress.webp', 'Deckpress', 'Tablodan oyun kartı', 'Spreadsheet to playing cards', 'kart card csv excel pdf oyun game'],
     ['#ctxproof', 'img/ctxproof.svg', 'ctxproof', 'Yapay zekâ kod ajanı denetimi', 'Checks for AI coding agents', 'ai ajan agent claude codex mcp'],
     ['#focusdim', 'img/focusdim.svg', 'FocusDim', 'Etkin pencere dışını karartır', 'Dims all but the active window', 'odak focus karart dim ekran screen'],
