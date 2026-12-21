@@ -329,7 +329,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
   <div class="glow" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="wrap">
     <div class="intro">
-      <a class="pill" href="#openrecover"><b><span class="tr">YENİ</span><span class="en">NEW</span></b><span class="tr">OpenRecover 0.3.0 çıktı</span><span class="en">OpenRecover 0.3.0 is out</span><span class="ar" aria-hidden="true">→</span></a>
+      <a class="pill" href="#openrecover"><b><span class="tr">YENİ</span><span class="en">NEW</span></b><span class="tr">OpenRecover 0.5.0 çıktı</span><span class="en">OpenRecover 0.5.0 is out</span><span class="ar" aria-hidden="true">→</span></a>
       <h1>
         <span class="tr"><span class="w" style="--i:0">Hızlı,</span> <span class="w" style="--i:1">ücretsiz,</span> <span class="w hl" style="--i:2">açık kaynak</span> <span class="w" style="--i:3">araçlar</span></span>
         <span class="en"><span class="w" style="--i:0">Fast,</span> <span class="w" style="--i:1">free,</span> <span class="w hl" style="--i:2">open-source</span> <span class="w" style="--i:3">tools</span></span>
@@ -348,7 +348,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
     </div>
     <div class="bento" id="araclar">
       <a class="tile lg" href="#darter" style="--c:#3b4fc4;--i:0"><span class="ver">v0.7.1</span><img class="ic" src="img/darter.webp" alt="" width="96" height="96"><span class="tt"><b>Darter</b><small class="tr">Windows için hızlı, paralel dosya kopyalama</small><small class="en">Fast, parallel file copy for Windows</small></span><span class="go" aria-hidden="true">↓</span></a>
-      <a class="tile lg" href="#openrecover" style="--c:#c2410c;--i:1"><span class="ver">v0.3.0</span><img class="ic" src="img/openrecover.webp" alt="" width="96" height="96"><span class="tt"><b>OpenRecover</b><small class="tr">SSD, HDD, USB ve SD kart için ücretsiz veri kurtarma</small><small class="en">Free data recovery for SSDs, HDDs, USB drives and SD cards</small></span><span class="go" aria-hidden="true">↓</span></a>
+      <a class="tile lg" href="#openrecover" style="--c:#c2410c;--i:1"><span class="ver">v0.5.0</span><img class="ic" src="img/openrecover.webp" alt="" width="96" height="96"><span class="tt"><b>OpenRecover</b><small class="tr">SSD, HDD, USB ve SD kart için ücretsiz veri kurtarma</small><small class="en">Free data recovery for SSDs, HDDs, USB drives and SD cards</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile" href="#seekr" style="--c:#0f6f9e;--i:2"><span class="ver">v0.6.0</span><img class="ic" src="img/seekr.webp" alt="" width="96" height="96"><span class="tt"><b>Seekr</b><small class="tr">Dosya içinde arama</small><small class="en">Search in files</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile" href="#deckpress" style="--c:#2b2b2e;--i:3"><span class="ver">v1.0.0</span><img class="ic" src="img/deckpress.webp" alt="" width="96" height="96"><span class="tt"><b>Deckpress</b><small class="tr">Kart tasarımı</small><small class="en">Card design</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile" href="#ctxproof" style="--c:#15803d;--i:4"><span class="ver">v0.5.1</span><img class="ic" src="img/ctxproof.svg" alt="" width="96" height="96"><span class="tt"><b>ctxproof</b><small class="tr">Yapay zekâ ajanı denetimi</small><small class="en">Checks for AI coding agents</small></span><span class="go" aria-hidden="true">↓</span></a>
@@ -471,21 +471,25 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="openrecover" style="--c:#c2410c">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img src="img/openrecover.webp" alt="OpenRecover logo" width="64" height="64"><div><h2>OpenRecover</h2><div class="meta"><span class="v">v0.3.0</span><span>Windows, Linux</span><span>Rust</span><span>MIT</span></div></div></div>
+      <div class="head"><img src="img/openrecover.webp" alt="OpenRecover logo" width="64" height="64"><div><h2>OpenRecover</h2><div class="meta"><span class="v">v0.5.0</span><span>Windows, Linux</span><span>Rust</span><span>MIT</span></div></div></div>
       <p class="lead"><span class="tr">SSD, HDD, USB bellek, SD kart ve disk imajları için ücretsiz veri kurtarma. Boyut ya da dosya sınırı yok, ücretli sürüm yok.</span><span class="en">Free data recovery for SSDs, HDDs, USB drives, SD cards and disk images. No size or file limits, no paid tier.</span></p>
       <ul class="tr">
-        <li><b>Yeni (0.3.0):</b> hızlı biçimlendirilmiş NTFS disklerden eski dosyaları adları ve klasörleriyle geri getirir; VHD, VHDX ve E01 disk imajlarını açar; SSD'de derin tarama daha hızlı</li>
-        <li><b>0.2.2 ile gelenler:</b> taranan diske hiçbir şey yazılmaz (devam kaydı ve günlükler başka diske gider), TRIM uyarısı, kalan süre tahmini ve düşük güç modu</li>
-        <li>NTFS, exFAT, FAT32 ve ext2/3/4 dosya sistemleri, klasör ağacıyla birlikte</li>
+        <li><b>Yeni (0.5.0):</b> ReFS disklerden silinen dosyaları adları ve klasörleriyle bulur (deneysel, şimdilik yalnızca Windows 11'in ReFS 3.14 disklerinde denendi)</li>
+        <li><b>0.4.0 ile gelenler:</b> biçimlendirilmiş FAT32 ve exFAT USB bellek ve SD kartlardan eski dosyalar; BitLocker diskleri parola ya da kurtarma anahtarıyla açma; Mac (HFS+, APFS) ve RAID/NAS diskleri; salt okunur disk görüntüleyici; Linux için .deb paketi</li>
+        <li><b>0.3.0 ile gelenler:</b> hızlı biçimlendirilmiş NTFS disklerden eski dosyalar; VHD, VHDX ve E01 disk imajları</li>
+        <li>Taranan diske hiçbir şey yazılmaz; TRIM uyarısı ve kalan süre tahmini</li>
+        <li>NTFS, exFAT, FAT32, ext2/3/4, HFS+, APFS ve ReFS dosya sistemleri, klasör ağacıyla birlikte</li>
         <li>Derin tarama: dosya imzalarından fotoğraf, video, ses ve belge kurtarma</li>
         <li>Kurtarmadan önce canlı önizleme</li>
         <li>7 arayüz dili, Türkçe dahil</li>
         <li>İlk gerçek denemede kendi SSD'mden 268.000'den fazla silinmiş dosya (yaklaşık 40 GB) kurtardı</li>
       </ul>
       <ul class="en">
-        <li><b>New in 0.3.0:</b> brings back old files from quick-formatted NTFS drives, with names and folders; opens VHD, VHDX and E01 disk images; faster deep scans on SSDs</li>
-        <li><b>Added in 0.2.2:</b> nothing is written to the scanned drive (resume files and logs go elsewhere), a TRIM warning, a time-left estimate and a low-power mode</li>
-        <li>NTFS, exFAT, FAT32 and ext2/3/4, with the folder tree rebuilt</li>
+        <li><b>New in 0.5.0:</b> finds deleted files on ReFS drives, with names and folders (experimental, so far tested only on ReFS 3.14 disks from Windows 11)</li>
+        <li><b>Added in 0.4.0:</b> old files from formatted FAT32 and exFAT USB sticks and SD cards; unlock BitLocker drives with a password or recovery key; Mac (HFS+, APFS) and RAID/NAS disks; a read-only disk viewer; a .deb package for Linux</li>
+        <li><b>Added in 0.3.0:</b> old files from quick-formatted NTFS drives; VHD, VHDX and E01 disk images</li>
+        <li>Nothing is written to the scanned drive; a TRIM warning and a time-left estimate</li>
+        <li>NTFS, exFAT, FAT32, ext2/3/4, HFS+, APFS and ReFS, with the folder tree rebuilt</li>
         <li>Deep scan: recovers photos, video, audio and documents from file signatures</li>
         <li>Live preview before you recover</li>
         <li>7 interface languages</li>
@@ -792,7 +796,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
   const items = [
     ['#darter', 'img/darter.webp', 'Darter', 'Hızlı dosya kopyalama', 'Fast file copy', 'kopya copy robocopy windows hız speed'],
     ['#hiz', 'img/darter.webp', 'Hız karşılaştırması|Speed comparison', 'Darter, robocopy, FastCopy, Gezgin', 'Darter, robocopy, FastCopy, Explorer', 'benchmark test'],
-    ['#openrecover', 'img/openrecover.webp', 'OpenRecover', 'Veri kurtarma, v0.3.0', 'Data recovery, v0.3.0', 'kurtar recover silinmiş deleted ntfs format ssd usb sd'],
+    ['#openrecover', 'img/openrecover.webp', 'OpenRecover', 'Veri kurtarma, v0.5.0', 'Data recovery, v0.5.0', 'kurtar recover silinmiş deleted ntfs refs bitlocker apfs format ssd usb sd'],
     ['#seekr', 'img/seekr.webp', 'Seekr', 'Dosyaların içinde arama', 'Search inside your files', 'ara search pdf word rtf html ocr'],
     ['#deckpress', 'img/deckpress.webp', 'Deckpress', 'Tablodan oyun kartı', 'Spreadsheet to playing cards', 'kart card csv excel pdf oyun game'],
     ['#ctxproof', 'img/ctxproof.svg', 'ctxproof', 'Yapay zekâ kod ajanı denetimi', 'Checks for AI coding agents', 'ai ajan agent claude codex mcp'],
