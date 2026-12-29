@@ -329,7 +329,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
   <div class="glow" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="wrap">
     <div class="intro">
-      <a class="pill" href="#openrecover"><b><span class="tr">YENİ</span><span class="en">NEW</span></b><span class="tr">OpenRecover 0.5.0 çıktı</span><span class="en">OpenRecover 0.5.0 is out</span><span class="ar" aria-hidden="true">→</span></a>
+      <a class="pill" href="#darter"><b><span class="tr">YENİ</span><span class="en">NEW</span></b><span class="tr">Darter 0.8.1 çıktı</span><span class="en">Darter 0.8.1 is out</span><span class="ar" aria-hidden="true">→</span></a>
       <h1>
         <span class="tr"><span class="w" style="--i:0">Hızlı,</span> <span class="w" style="--i:1">ücretsiz,</span> <span class="w hl" style="--i:2">açık kaynak</span> <span class="w" style="--i:3">araçlar</span></span>
         <span class="en"><span class="w" style="--i:0">Fast,</span> <span class="w" style="--i:1">free,</span> <span class="w hl" style="--i:2">open-source</span> <span class="w" style="--i:3">tools</span></span>
@@ -347,7 +347,7 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
       <div><b><span class="tr"><span class="num" data-to="500000" data-loc="tr">500.000</span>+</span><span class="en"><span class="num" data-to="500000" data-loc="en">500,000</span>+</span></b><span class="tr">Minecraft modu indirmesi</span><span class="en">Minecraft mod downloads</span></div>
     </div>
     <div class="bento" id="araclar">
-      <a class="tile lg" href="#darter" style="--c:#3b4fc4;--i:0"><span class="ver">v0.7.1</span><img class="ic" src="img/darter.webp" alt="" width="96" height="96"><span class="tt"><b>Darter</b><small class="tr">Windows için hızlı, paralel dosya kopyalama</small><small class="en">Fast, parallel file copy for Windows</small></span><span class="go" aria-hidden="true">↓</span></a>
+      <a class="tile lg" href="#darter" style="--c:#3b4fc4;--i:0"><span class="ver">v0.8.1</span><img class="ic" src="img/darter.webp" alt="" width="96" height="96"><span class="tt"><b>Darter</b><small class="tr">Windows için hızlı, paralel dosya kopyalama</small><small class="en">Fast, parallel file copy for Windows</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile lg" href="#openrecover" style="--c:#c2410c;--i:1"><span class="ver">v0.5.0</span><img class="ic" src="img/openrecover.webp" alt="" width="96" height="96"><span class="tt"><b>OpenRecover</b><small class="tr">SSD, HDD, USB ve SD kart için ücretsiz veri kurtarma</small><small class="en">Free data recovery for SSDs, HDDs, USB drives and SD cards</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile" href="#seekr" style="--c:#0f6f9e;--i:2"><span class="ver">v0.6.0</span><img class="ic" src="img/seekr.webp" alt="" width="96" height="96"><span class="tt"><b>Seekr</b><small class="tr">Dosya içinde arama</small><small class="en">Search in files</small></span><span class="go" aria-hidden="true">↓</span></a>
       <a class="tile" href="#deckpress" style="--c:#2b2b2e;--i:3"><span class="ver">v1.0.0</span><img class="ic" src="img/deckpress.webp" alt="" width="96" height="96"><span class="tt"><b>Deckpress</b><small class="tr">Kart tasarımı</small><small class="en">Card design</small></span><span class="go" aria-hidden="true">↓</span></a>
@@ -387,14 +387,15 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
 <section class="band tool" id="darter" style="--c:#3b4fc4">
   <div class="wrap">
     <div class="copy" data-r>
-      <div class="head"><img src="img/darter.webp" alt="Darter logo" width="64" height="64"><div><h2>Darter</h2><div class="meta"><span class="v">v0.7.1</span><span>Windows</span><span>Rust</span><span>MIT</span></div></div></div>
+      <div class="head"><img src="img/darter.webp" alt="Darter logo" width="64" height="64"><div><h2>Darter</h2><div class="meta"><span class="v">v0.8.1</span><span>Windows</span><span>Rust</span><span>MIT</span></div></div></div>
       <p class="lead"><span class="tr">Windows için hızlı, paralel bir dosya kopyalama aracı. Binlerce küçük dosyalı klasörlerde hızlı olmak için yapıldı.</span><span class="en">A fast, parallel file copy tool for Windows, built to be fast on folders with thousands of small files.</span></p>
       <ul class="tr">
         <li>Sağ tık menüsünde <b>Darter ile yapıştır</b></li>
         <li>İlerleme, hız, kalan süre ve İptal düğmesi olan kopyalama penceresi</li>
         <li>Kopyalanamayan dosyada sorar: tekrar dene, atla ya da iptal; gerekirse yönetici olarak devam eder</li>
-        <li><b>Yeni (0.7.1):</b> SSD'de varsayılan iş parçacığı 8'den 16'ya çıktı; 100.000 küçük dosyada %13 daha hızlı</li>
-        <li><b>0.7.0 ile gelenler:</b> klasör zamanlarını korur; <code>--mirror</code> hedefte fazla kalanları siler, <code>--resume</code> yarım kalan büyük dosyaya kaldığı yerden devam eder, <code>--acl</code> izinleri de kopyalar</li>
+        <li><b>Yeni (0.8.1):</b> <b>Bitince bilgisayarı kapat</b> kutusu (komut satırında <code>--shutdown</code>); 60 saniyelik geri sayım iptal edilebilir</li>
+        <li><b>0.8.0 ile gelenler:</b> SSD'de çok klasörlü kopyalar daha hızlı (100 klasörde 8.000 küçük dosyada aynı diskte yaklaşık %40 daha kısa); boş alan yetmiyorsa baştan söyler; kopya sürerken bilgisayar uykuya geçmez</li>
+        <li>Klasör zamanlarını korur; <code>--mirror</code> hedefte fazla kalanları siler, <code>--resume</code> yarım kalan büyük dosyaya kaldığı yerden devam eder, <code>--acl</code> izinleri de kopyalar</li>
         <li>USB ile bağlı Android telefona ve telefondan kopyalar (MTP); 295 MB'lık testte Gezgin 58,1 sn, Darter 12,6 sn</li>
         <li>Büyük dosyalar için kendi kopyalama motoru, isteğe bağlı xxh3 doğrulama</li>
         <li>Gerçek bir oyun klasöründe (Cyberpunk, 76 GB, yaklaşık 5.100 dosya), bir arkadaşımın bilgisayarında: Gezgin yaklaşık 150 sn, Darter 0.6.4 yaklaşık 132 sn</li>
@@ -404,8 +405,9 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
         <li><b>Paste with Darter</b> in the right-click menu</li>
         <li>Copy window with progress, speed, time remaining and Cancel</li>
         <li>Asks when a file can't be copied: try again, skip or cancel; can continue as administrator</li>
-        <li><b>New in 0.7.1:</b> 16 workers by default on SSDs (was 8); 13% faster on 100,000 small files</li>
-        <li><b>Added in 0.7.0:</b> keeps folder times; <code>--mirror</code> deletes extra files in the destination, <code>--resume</code> continues a half-copied large file where it stopped, <code>--acl</code> copies permissions too</li>
+        <li><b>New in 0.8.1:</b> a <b>Shut down the PC when done</b> box (<code>--shutdown</code> on the command line), with a 60-second countdown you can cancel</li>
+        <li><b>Added in 0.8.0:</b> faster copies with many folders on SSDs (8,000 small files in 100 folders took about 40% less time on one disk); too little free space is reported at the start; the PC stays awake while copying</li>
+        <li>Keeps folder times; <code>--mirror</code> deletes extra files in the destination, <code>--resume</code> continues a half-copied large file where it stopped, <code>--acl</code> copies permissions too</li>
         <li>Copies to and from an Android phone over USB (MTP); in a 295 MB test, Explorer took 58.1 s and Darter 12.6 s</li>
         <li>Its own engine for large files, optional xxh3 verification</li>
         <li>On a real game folder (Cyberpunk, 76 GB, about 5,100 files) on a friend's PC: Explorer about 150 s, Darter 0.6.4 about 132 s</li>
@@ -414,14 +416,15 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
       <div class="btns">
         <a class="btn main" href="https://github.com/Cukkoo12/Darter/releases/latest"><span class="tr">İndir</span><span class="en">Download</span></a>
         <a class="btn" href="https://github.com/Cukkoo12/Darter"><span>GitHub</span></a>
+        <a class="btn" href="https://windhawk.net/mods/darter-fast-copy"><span class="tr">Windhawk eklentisi</span><span class="en">Windhawk mod</span></a>
       </div>
     </div>
     <div>
       <div class="bench" data-r="right" style="--d:.15s">
         <span class="big"><span class="tr"><span class="num" data-to="1.6" data-dec="1" data-loc="tr">1,6</span>× daha hızlı</span><span class="en"><span class="num" data-to="1.6" data-dec="1" data-loc="en">1.6</span>× faster</span></span>
-        <p style="margin-top:12px"><span class="tr">100.000 küçük dosyada (4 KB, toplam 409,6 MB) FastCopy'ye göre, 7 sıralı turun medyanı. robocopy /MT:8'den de %19 hızlı.</span><span class="en">than FastCopy on 100,000 small files (4 KB, 409.6 MB in total), median of 7 alternating rounds. Also 19% faster than robocopy /MT:8.</span></p>
+        <p style="margin-top:12px"><span class="tr">100.000 küçük dosyada (4 KB, toplam 409,6 MB) FastCopy'ye göre, 7 sıralı turun medyanı (Darter 0.7.1). robocopy /MT:8'den de %19 hızlı.</span><span class="en">than FastCopy on 100,000 small files (4 KB, 409.6 MB in total), median of 7 alternating rounds (Darter 0.7.1). Also 19% faster than robocopy /MT:8.</span></p>
         <h3><span class="tr">Süre, saniye (az olan iyi)</span><span class="en">Time in seconds (lower is better)</span></h3>
-        <div class="row"><span>Darter 0.7.1</span><div class="bar"><i style="width:61.9%"></i></div><span><span class="tr"><span class="num" data-to="22.35" data-dec="2" data-loc="tr">22,35</span></span><span class="en"><span class="num" data-to="22.35" data-dec="2" data-loc="en">22.35</span></span></span></div>
+        <div class="row"><span>Darter</span><div class="bar"><i style="width:61.9%"></i></div><span><span class="tr"><span class="num" data-to="22.35" data-dec="2" data-loc="tr">22,35</span></span><span class="en"><span class="num" data-to="22.35" data-dec="2" data-loc="en">22.35</span></span></span></div>
         <div class="row dim"><span>FastCopy</span><div class="bar"><i style="width:100%"></i></div><span><span class="tr"><span class="num" data-to="36.08" data-dec="2" data-loc="tr">36,08</span></span><span class="en"><span class="num" data-to="36.08" data-dec="2" data-loc="en">36.08</span></span></span></div>
         <p class="note"><span class="tr">i5-12450H, iki NVMe SSD, Windows 11, antivirüs açık. Sonuçlar donanıma ve antivirüs ayarlarına göre değişir; repodaki betiklerle kendi makinende ölçebilirsin.</span><span class="en">i5-12450H, two NVMe SSDs, Windows 11, antivirus on. Results depend on hardware and antivirus settings; the scripts in the repo measure it on your own machine.</span></p>
         <p class="note"><a href="#hiz"><b><span class="tr">Tüm araçlarla karşılaştırma ↓</span><span class="en">Compared with every tool ↓</span></b></a></p>
@@ -441,11 +444,11 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
       <div class="chart" data-r>
         <h3><span class="tr">100.000 küçük dosya</span><span class="en">100,000 small files</span></h3>
         <p class="sub"><span class="tr">4 KB, toplam 409,6 MB · aynı disk · saniye</span><span class="en">4 KB each, 409.6 MB in total · same disk · seconds</span></p>
-        <div class="row hi"><span>Darter 0.7.1</span><div class="bar"><i style="width:61.9%"></i></div><span><span class="tr"><span class="num" data-to="22.35" data-dec="2" data-loc="tr">22,35</span></span><span class="en"><span class="num" data-to="22.35" data-dec="2" data-loc="en">22.35</span></span></span></div>
+        <div class="row hi"><span>Darter</span><div class="bar"><i style="width:61.9%"></i></div><span><span class="tr"><span class="num" data-to="22.35" data-dec="2" data-loc="tr">22,35</span></span><span class="en"><span class="num" data-to="22.35" data-dec="2" data-loc="en">22.35</span></span></span></div>
         <div class="row dim"><span>robocopy /MT:32</span><div class="bar"><i style="width:62.9%"></i></div><span><span class="tr"><span class="num" data-to="22.70" data-dec="2" data-loc="tr">22,70</span></span><span class="en"><span class="num" data-to="22.70" data-dec="2" data-loc="en">22.70</span></span></span></div>
         <div class="row dim"><span>robocopy /MT:8</span><div class="bar"><i style="width:76.4%"></i></div><span><span class="tr"><span class="num" data-to="27.58" data-dec="2" data-loc="tr">27,58</span></span><span class="en"><span class="num" data-to="27.58" data-dec="2" data-loc="en">27.58</span></span></span></div>
         <div class="row dim"><span>FastCopy</span><div class="bar"><i style="width:100%"></i></div><span><span class="tr"><span class="num" data-to="36.08" data-dec="2" data-loc="tr">36,08</span></span><span class="en"><span class="num" data-to="36.08" data-dec="2" data-loc="en">36.08</span></span></span></div>
-        <p class="note"><span class="tr">i5-12450H, iki NVMe SSD, Windows 11, antivirüs açık. 7 tur, araçlar sırayla; değerler medyan. Darter ve robocopy /MT:32 artık başa baş. Büyük dosyalarda (3 × 1 GB) net bir kazanan yok. TeraCopy ve Gezgin bu turda ölçülmedi; eski tek ölçümde 372,9 sn ve 517,6 sn sürmüşlerdi.</span><span class="en">i5-12450H, two NVMe SSDs, Windows 11, antivirus on. 7 rounds, tools alternating; values are medians. Darter and robocopy /MT:32 are now about level. Large files (3 × 1 GB) have no clear winner. TeraCopy and Explorer were not in this run; in an earlier single run they took 372.9 s and 517.6 s.</span></p>
+        <p class="note"><span class="tr">i5-12450H, iki NVMe SSD, Windows 11, antivirüs açık. 7 tur, araçlar sırayla; değerler medyan. Darter 0.7.1 ile ölçüldü. Darter ve robocopy /MT:32 artık başa baş. Büyük dosyalarda (3 × 1 GB) net bir kazanan yok. TeraCopy ve Gezgin bu turda ölçülmedi; eski tek ölçümde 372,9 sn ve 517,6 sn sürmüşlerdi.</span><span class="en">i5-12450H, two NVMe SSDs, Windows 11, antivirus on. 7 rounds, tools alternating; values are medians. Measured with Darter 0.7.1. Darter and robocopy /MT:32 are now about level. Large files (3 × 1 GB) have no clear winner. TeraCopy and Explorer were not in this run; in an earlier single run they took 372.9 s and 517.6 s.</span></p>
       </div>
       <div class="chart" data-r="right" style="--d:.12s">
         <h3><span class="tr">Darter ve Gezgin</span><span class="en">Darter and Explorer</span></h3>
@@ -463,6 +466,23 @@ li:nth-child(1){--i:0}li:nth-child(2){--i:1}li:nth-child(3){--i:2}li:nth-child(4
         <div class="row hi"><span>Darter</span><div class="bar"><i style="width:88.0%"></i></div><span>~<span class="tr"><span class="num" data-to="132" data-dec="0" data-loc="tr">132</span></span><span class="en"><span class="num" data-to="132" data-dec="0" data-loc="en">132</span></span></span></div>
         <div class="row dim"><span><span class="tr">Gezgin</span><span class="en">Explorer</span></span><div class="bar"><i style="width:100.0%"></i></div><span>~<span class="tr"><span class="num" data-to="150" data-dec="0" data-loc="tr">150</span></span><span class="en"><span class="num" data-to="150" data-dec="0" data-loc="en">150</span></span></span></div>
         <p class="note"><span class="tr">Sonuçlar diske, işlemciye ve antivirüse göre değişir. Ölçüm betikleri Darter'ın GitHub sayfasında.</span><span class="en">Results depend on the disks, the CPU and antivirus. The benchmark scripts are on Darter's GitHub page.</span></p>
+      </div>
+      <div class="chart" data-r style="grid-column:1/-1">
+        <h3><span class="tr">Darter, robocopy ve Windows</span><span class="en">Darter, robocopy and Windows</span></h3>
+        <p class="sub"><span class="tr">Kopyalama ve taşıma, bir SSD'den diğerine · saniye</span><span class="en">Copies and moves, from one SSD to another · seconds</span></p>
+        <h4><span><span class="tr">100 klasörde 10.000 küçük dosya kopyalama</span><span class="en">Copying 10,000 small files in 100 folders</span></span><span class="x"><span class="tr">16–19× hızlı</span><span class="en">16–19× faster</span></span></h4>
+        <div class="row hi"><span>Darter</span><div class="bar"><i style="width:6.0%"></i></div><span><span class="tr"><span class="num" data-to="1.0" data-dec="1" data-loc="tr">1,0</span></span><span class="en"><span class="num" data-to="1.0" data-dec="1" data-loc="en">1.0</span></span></span></div>
+        <div class="row dim"><span>robocopy /MT:16</span><div class="bar"><i style="width:13.8%"></i></div><span><span class="tr"><span class="num" data-to="2.3" data-dec="1" data-loc="tr">2,3</span></span><span class="en"><span class="num" data-to="2.3" data-dec="1" data-loc="en">2.3</span></span></span></div>
+        <div class="row dim"><span>Windows</span><div class="bar"><i style="width:100.0%"></i></div><span><span class="tr"><span class="num" data-to="16.7" data-dec="1" data-loc="tr">16,7</span></span><span class="en"><span class="num" data-to="16.7" data-dec="1" data-loc="en">16.7</span></span></span></div>
+        <h4><span><span class="tr">Tek klasörde 10.000 küçük dosya kopyalama</span><span class="en">Copying 10,000 small files in one folder</span></span><span class="x"><span class="tr">9–12× hızlı</span><span class="en">9–12× faster</span></span></h4>
+        <div class="row hi"><span>Darter</span><div class="bar"><i style="width:8.4%"></i></div><span><span class="tr"><span class="num" data-to="1.3" data-dec="1" data-loc="tr">1,3</span></span><span class="en"><span class="num" data-to="1.3" data-dec="1" data-loc="en">1.3</span></span></span></div>
+        <div class="row dim"><span>robocopy /MT:16</span><div class="bar"><i style="width:16.2%"></i></div><span><span class="tr"><span class="num" data-to="2.5" data-dec="1" data-loc="tr">2,5</span></span><span class="en"><span class="num" data-to="2.5" data-dec="1" data-loc="en">2.5</span></span></span></div>
+        <div class="row dim"><span>Windows</span><div class="bar"><i style="width:100.0%"></i></div><span><span class="tr"><span class="num" data-to="15.4" data-dec="1" data-loc="tr">15,4</span></span><span class="en"><span class="num" data-to="15.4" data-dec="1" data-loc="en">15.4</span></span></span></div>
+        <h4><span><span class="tr">20 klasörde 2.000 küçük dosya taşıma</span><span class="en">Moving 2,000 small files in 20 folders</span></span><span class="x"><span class="tr">11–15× hızlı</span><span class="en">11–15× faster</span></span></h4>
+        <div class="row hi"><span>Darter</span><div class="bar"><i style="width:7.1%"></i></div><span><span class="tr"><span class="num" data-to="0.44" data-dec="2" data-loc="tr">0,44</span></span><span class="en"><span class="num" data-to="0.44" data-dec="2" data-loc="en">0.44</span></span></span></div>
+        <div class="row dim"><span>robocopy /MT:16</span><div class="bar"><i style="width:9.0%"></i></div><span><span class="tr"><span class="num" data-to="0.56" data-dec="2" data-loc="tr">0,56</span></span><span class="en"><span class="num" data-to="0.56" data-dec="2" data-loc="en">0.56</span></span></span></div>
+        <div class="row dim"><span>Windows</span><div class="bar"><i style="width:100.0%"></i></div><span><span class="tr"><span class="num" data-to="6.20" data-dec="2" data-loc="tr">6,20</span></span><span class="en"><span class="num" data-to="6.20" data-dec="2" data-loc="en">6.20</span></span></span></div>
+        <p class="note"><span class="tr">Darter'ın Windhawk eklentisiyle ölçüldü (1.0.5, katalog için incelemede). Kat farkı Windows'a göre, turlar arasındaki aralık. 5 tur, araçlar rastgele sırayla; süreler medyan. Gezgin'in içinde değil, eklentinin kodunu çalıştıran bir test programıyla ölçüldü; antivirüs dosyaları önceden görmüştü. Büyük dosyalarda net bir kazanç yok: 12 GB'ta Darter 218, Windows 204, robocopy 208 sn.</span><span class="en">Measured with Darter's Windhawk mod (1.0.5, in review for the catalog). The gain is over Windows, as the range over the rounds. 5 rounds, tools in random order; times are medians. Measured outside Explorer, with a test program that runs the mod's code; the antivirus had already seen the files. No clear gain on big files: for 12 GB Darter took 218 s, Windows 204 s and robocopy 208 s.</span></p>
       </div>
     </div>
   </div>
